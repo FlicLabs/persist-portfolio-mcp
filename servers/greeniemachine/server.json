@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.fliclabs/greeniemachine",
+  "title": "Green Machine Sports Analytics MCP",
+  "description": "Search Green Machine sports analytics guides, model strategy trackers, and Pro Stripe plans.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.greeniemachine.com",
+  "repository": {
+    "url": "https://github.com/FlicLabs/persist-portfolio-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.greeniemachine.com/favicon.ico",
+      "mimeType": "image/x-icon"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/greeniemachine/mcp"
+    }
+  ]
+}

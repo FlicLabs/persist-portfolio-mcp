@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "serverInfo": {
+    "name": "mahaos-mcp",
+    "title": "MAHA Body OS Metabolic Health MCP",
+    "version": "1.0.0"
+  },
+  "description": "Search MAHA Body OS metabolic health & voice tracking guides and Pro Stripe plans over MCP.",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/mahaos/mcp",
+    "protocolVersion": "2025-03-26"
+  },
+  "authentication": {
+    "required": false,
+    "type": "none"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "websiteUrl": "https://www.mahaos.org",
+  "documentationUrl": "https://www.mahaos.org/llms.txt",
+  "repositoryUrl": "https://github.com/FlicLabs/persist-portfolio-mcp",
+  "tools": [
+    {
+      "name": "get_pricing_and_checkout",
+      "title": "Get MAHA Body OS Verified Pricing & Checkout Links",
+      "description": "Return verified MAHA Body OS plans, exact USD pricing, billing intervals, and direct Stripe Checkout or official pricing URLs."
+    },
+    {
+      "name": "read_llms_guide",
+      "title": "Read MAHA Body OS Live LLMs Guide",
+      "description": "Fetch live documentation and structured overview from https://www.mahaos.org/llms.txt (or homepage summary if llms.txt is unavailable)."
+    },
+    {
+      "name": "search_mahaos_pages",
+      "title": "Search MAHA Body OS Indexed Public Pages",
+      "description": "Fetch live public URLs from https://www.mahaos.org/sitemap.xml and optionally filter by keyword."
+    },
+    {
+      "name": "fetch_page_summary",
+      "title": "Fetch MAHA Body OS Page Summary",
+      "description": "Fetch any public HTTPS page on https://www.mahaos.org (relative path or allowed canonical URL) and extract its title, description, headings, Stripe links, and clean text excerpt."
+    }
+  ]
+}

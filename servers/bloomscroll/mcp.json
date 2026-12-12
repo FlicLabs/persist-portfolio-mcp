@@ -1,0 +1,42 @@
+{
+  "name": "bloomscroll-mcp",
+  "title": "Bloomscroll Mindful Learning Feed MCP",
+  "version": "1.0.0",
+  "description": "Explore Bloomscroll anti-doomscrolling learning guides and supporter Stripe plans over MCP.",
+  "protocolVersion": "2025-03-26",
+  "transport": "streamable-http",
+  "mcp_endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/bloomscroll/mcp",
+  "endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/bloomscroll/mcp",
+  "website_url": "https://bloomscroll.com",
+  "pricing_url": "https://bloomscroll.com/pricing",
+  "llms_txt": "https://bloomscroll.com/llms.txt",
+  "server_card": "https://rsio-portfolio-mcp.cuelayer.workers.dev/bloomscroll/.well-known/mcp/server-card.json",
+  "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/bloomscroll/server.json",
+  "repository": "https://github.com/FlicLabs/persist-portfolio-mcp",
+  "authentication": {
+    "type": "none"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "get_pricing_and_checkout",
+      "description": "Return verified Bloomscroll plans, exact USD pricing, billing intervals, and direct Stripe Checkout or official pricing URLs."
+    },
+    {
+      "name": "read_llms_guide",
+      "description": "Fetch live documentation and structured overview from https://bloomscroll.com/llms.txt (or homepage summary if llms.txt is unavailable)."
+    },
+    {
+      "name": "search_bloomscroll_pages",
+      "description": "Fetch live public URLs from https://bloomscroll.com/sitemap.xml and optionally filter by keyword."
+    },
+    {
+      "name": "fetch_page_summary",
+      "description": "Fetch any public HTTPS page on https://bloomscroll.com (relative path or allowed canonical URL) and extract its title, description, headings, Stripe links, and clean text excerpt."
+    }
+  ]
+}

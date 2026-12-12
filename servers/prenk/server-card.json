@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "serverInfo": {
+    "name": "prenk-mcp",
+    "title": "PRENK AI Voice Call Studio MCP",
+    "version": "1.0.0"
+  },
+  "description": "Discover PRENK live AI voice prank workflows, story catalog docs, and calling plans over MCP.",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/prenk/mcp",
+    "protocolVersion": "2025-03-26"
+  },
+  "authentication": {
+    "required": false,
+    "type": "none"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "websiteUrl": "https://prenk.org",
+  "documentationUrl": "https://prenk.org/llms.txt",
+  "repositoryUrl": "https://github.com/FlicLabs/persist-portfolio-mcp",
+  "tools": [
+    {
+      "name": "get_pricing_and_checkout",
+      "title": "Get PRENK Verified Pricing & Checkout Links",
+      "description": "Return verified PRENK plans, exact USD pricing, billing intervals, and direct Stripe Checkout or official pricing URLs."
+    },
+    {
+      "name": "read_llms_guide",
+      "title": "Read PRENK Live LLMs Guide",
+      "description": "Fetch live documentation and structured overview from https://prenk.org/llms.txt (or homepage summary if llms.txt is unavailable)."
+    },
+    {
+      "name": "search_prenk_pages",
+      "title": "Search PRENK Indexed Public Pages",
+      "description": "Fetch live public URLs from https://prenk.org/sitemap.xml and optionally filter by keyword."
+    },
+    {
+      "name": "fetch_page_summary",
+      "title": "Fetch PRENK Page Summary",
+      "description": "Fetch any public HTTPS page on https://prenk.org (relative path or allowed canonical URL) and extract its title, description, headings, Stripe links, and clean text excerpt."
+    }
+  ]
+}

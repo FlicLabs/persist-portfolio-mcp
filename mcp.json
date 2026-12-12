@@ -1,0 +1,125 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "familyunit": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/familyunit/mcp"
+    },
+    "charitology": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/charitology/mcp"
+    },
+    "medunlock": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/medunlock/mcp"
+    },
+    "fraudbad": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/fraudbad/mcp"
+    },
+    "congressatlas": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/congressatlas/mcp"
+    },
+    "prophetventures": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/prophetventures/mcp"
+    },
+    "thesituationmonitor": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/thesituationmonitor/mcp"
+    },
+    "geminilaunch": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/geminilaunch/mcp"
+    },
+    "gameofcreators": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/gameofcreators/mcp"
+    },
+    "gifstudios": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/gifstudios/mcp"
+    },
+    "gifmor": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/gifmor/mcp"
+    },
+    "swissmote": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/swissmote/mcp"
+    },
+    "mahaos": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/mahaos/mcp"
+    },
+    "greeniemachine": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/greeniemachine/mcp"
+    },
+    "prenk": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/prenk/mcp"
+    },
+    "pumpgym": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/pumpgym/mcp"
+    },
+    "teethsi": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/teethsi/mcp"
+    },
+    "bloomscroll": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/bloomscroll/mcp"
+    },
+    "creatorships": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/creatorships/mcp"
+    },
+    "neighborgood": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/neighborgood/mcp"
+    },
+    "wemotions": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/wemotions/mcp"
+    },
+    "mememates": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/mememates/mcp"
+    },
+    "shroomtherapy": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/shroomtherapy/mcp"
+    },
+    "delegatecapital": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/delegatecapital/mcp"
+    },
+    "starterstudio": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/starterstudio/mcp"
+    },
+    "vibescoded": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/vibescoded/mcp"
+    },
+    "minivanguard": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/minivanguard/mcp"
+    },
+    "audiosage": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/audiosage/mcp"
+    },
+    "workplete": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/workplete/mcp"
+    },
+    "colabio": {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/colabio/mcp"
+    }
+  }
+}

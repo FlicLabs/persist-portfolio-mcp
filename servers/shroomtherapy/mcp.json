@@ -1,0 +1,46 @@
+{
+  "name": "shroomtherapy-mcp",
+  "title": "ShroomTherapy 50-State Legal Guide MCP",
+  "version": "1.0.0",
+  "description": "Lookup 2026 U.S. 50-state psilocybin therapy legal guides, clinic rules, and Stripe handbooks.",
+  "protocolVersion": "2025-03-26",
+  "transport": "streamable-http",
+  "mcp_endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/shroomtherapy/mcp",
+  "endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/shroomtherapy/mcp",
+  "website_url": "https://shroomtherapy.org",
+  "pricing_url": "https://shroomtherapy.org/pricing",
+  "llms_txt": "https://shroomtherapy.org/llms.txt",
+  "server_card": "https://rsio-portfolio-mcp.cuelayer.workers.dev/shroomtherapy/.well-known/mcp/server-card.json",
+  "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/shroomtherapy/server.json",
+  "repository": "https://github.com/FlicLabs/persist-portfolio-mcp",
+  "authentication": {
+    "type": "none"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "lookup_state_psilocybin_law",
+      "description": "Fetch live 2026 state psilocybin therapy legal status, clinical rules, and access guidance from shroomtherapy.org/states/<state>."
+    },
+    {
+      "name": "get_pricing_and_checkout",
+      "description": "Return verified ShroomTherapy plans, exact USD pricing, billing intervals, and direct Stripe Checkout or official pricing URLs."
+    },
+    {
+      "name": "read_llms_guide",
+      "description": "Fetch live documentation and structured overview from https://shroomtherapy.org/llms.txt (or homepage summary if llms.txt is unavailable)."
+    },
+    {
+      "name": "search_shroomtherapy_pages",
+      "description": "Fetch live public URLs from https://shroomtherapy.org/sitemap.xml and optionally filter by keyword."
+    },
+    {
+      "name": "fetch_page_summary",
+      "description": "Fetch any public HTTPS page on https://shroomtherapy.org (relative path or allowed canonical URL) and extract its title, description, headings, Stripe links, and clean text excerpt."
+    }
+  ]
+}

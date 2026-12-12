@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.fliclabs/thesituationmonitor",
+  "title": "The Situation Monitor Live Threat MCP",
+  "description": "Query live cybersecurity breaches, ransomware, exploited CVEs, and malicious packages over MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://thesituationmonitor.org",
+  "repository": {
+    "url": "https://github.com/FlicLabs/persist-portfolio-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://thesituationmonitor.org/favicon.ico",
+      "mimeType": "image/x-icon"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/thesituationmonitor/mcp"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "creatorships-mcp",
+  "title": "Creatorships Creator Discovery MCP",
+  "version": "1.0.0",
+  "description": "Discover Creatorships AI influencer analytics docs and Individual/Agency Stripe plans over MCP.",
+  "protocolVersion": "2025-03-26",
+  "transport": "streamable-http",
+  "mcp_endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/creatorships/mcp",
+  "endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/creatorships/mcp",
+  "website_url": "https://www.creatorships.org",
+  "pricing_url": "https://www.creatorships.org/pricing",
+  "llms_txt": "https://www.creatorships.org/llms.txt",
+  "server_card": "https://rsio-portfolio-mcp.cuelayer.workers.dev/creatorships/.well-known/mcp/server-card.json",
+  "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/creatorships/server.json",
+  "repository": "https://github.com/FlicLabs/persist-portfolio-mcp",
+  "authentication": {
+    "type": "none"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "get_pricing_and_checkout",
+      "description": "Return verified Creatorships plans, exact USD pricing, billing intervals, and direct Stripe Checkout or official pricing URLs."
+    },
+    {
+      "name": "read_llms_guide",
+      "description": "Fetch live documentation and structured overview from https://www.creatorships.org/llms.txt (or homepage summary if llms.txt is unavailable)."
+    },
+    {
+      "name": "search_creatorships_pages",
+      "description": "Fetch live public URLs from https://www.creatorships.org/sitemap.xml and optionally filter by keyword."
+    },
+    {
+      "name": "fetch_page_summary",
+      "description": "Fetch any public HTTPS page on https://www.creatorships.org (relative path or allowed canonical URL) and extract its title, description, headings, Stripe links, and clean text excerpt."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "1.0",
+  "serverInfo": {
+    "name": "starterstudio-mcp",
+    "title": "Starter Studio Investor Readiness MCP",
+    "version": "1.0.0"
+  },
+  "description": "Search StarterStud.io pre-seed & seed investor readiness guides and Stripe kits over MCP.",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/starterstudio/mcp",
+    "protocolVersion": "2025-03-26"
+  },
+  "authentication": {
+    "required": false,
+    "type": "none"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "websiteUrl": "https://starterstud.io",
+  "documentationUrl": "https://starterstud.io/llms.txt",
+  "repositoryUrl": "https://github.com/FlicLabs/persist-portfolio-mcp",
+  "tools": [
+    {
+      "name": "search_fundraising_guides",
+      "title": "Search Pre-Seed & Seed Fundraising Guides",
+      "description": "Search live founder readiness, pitch deck, and pre-seed/seed fundraising guides on starterstud.io/sitemap.xml."
+    },
+    {
+      "name": "get_pricing_and_checkout",
+      "title": "Get Starter Studio Verified Pricing & Checkout Links",
+      "description": "Return verified Starter Studio plans, exact USD pricing, billing intervals, and direct Stripe Checkout or official pricing URLs."
+    },
+    {
+      "name": "read_llms_guide",
+      "title": "Read Starter Studio Live LLMs Guide",
+      "description": "Fetch live documentation and structured overview from https://starterstud.io/llms.txt (or homepage summary if llms.txt is unavailable)."
+    },
+    {
+      "name": "search_starterstudio_pages",
+      "title": "Search Starter Studio Indexed Public Pages",
+      "description": "Fetch live public URLs from https://starterstud.io/sitemap.xml and optionally filter by keyword."
+    },
+    {
+      "name": "fetch_page_summary",
+      "title": "Fetch Starter Studio Page Summary",
+      "description": "Fetch any public HTTPS page on https://starterstud.io (relative path or allowed canonical URL) and extract its title, description, headings, Stripe links, and clean text excerpt."
+    }
+  ]
+}

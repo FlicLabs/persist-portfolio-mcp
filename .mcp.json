@@ -1,0 +1,124 @@
+{
+  "mcpServers": {
+    "familyunit": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/familyunit/mcp"
+    },
+    "charitology": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/charitology/mcp"
+    },
+    "medunlock": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/medunlock/mcp"
+    },
+    "fraudbad": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/fraudbad/mcp"
+    },
+    "congressatlas": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/congressatlas/mcp"
+    },
+    "prophetventures": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/prophetventures/mcp"
+    },
+    "thesituationmonitor": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/thesituationmonitor/mcp"
+    },
+    "geminilaunch": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/geminilaunch/mcp"
+    },
+    "gameofcreators": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/gameofcreators/mcp"
+    },
+    "gifstudios": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/gifstudios/mcp"
+    },
+    "gifmor": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/gifmor/mcp"
+    },
+    "swissmote": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/swissmote/mcp"
+    },
+    "mahaos": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/mahaos/mcp"
+    },
+    "greeniemachine": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/greeniemachine/mcp"
+    },
+    "prenk": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/prenk/mcp"
+    },
+    "pumpgym": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/pumpgym/mcp"
+    },
+    "teethsi": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/teethsi/mcp"
+    },
+    "bloomscroll": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/bloomscroll/mcp"
+    },
+    "creatorships": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/creatorships/mcp"
+    },
+    "neighborgood": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/neighborgood/mcp"
+    },
+    "wemotions": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/wemotions/mcp"
+    },
+    "mememates": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/mememates/mcp"
+    },
+    "shroomtherapy": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/shroomtherapy/mcp"
+    },
+    "delegatecapital": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/delegatecapital/mcp"
+    },
+    "starterstudio": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/starterstudio/mcp"
+    },
+    "vibescoded": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/vibescoded/mcp"
+    },
+    "minivanguard": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/minivanguard/mcp"
+    },
+    "audiosage": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/audiosage/mcp"
+    },
+    "workplete": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/workplete/mcp"
+    },
+    "colabio": {
+      "type": "http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/colabio/mcp"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "serverInfo": {
+    "name": "gifstudios-mcp",
+    "title": "GIF Studios Brand GIF Packs MCP",
+    "version": "1.0.0"
+  },
+  "description": "Discover GIF Studios GIPHY/KLIPY brand verification guides and self-serve Stripe GIF packs.",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/gifstudios/mcp",
+    "protocolVersion": "2025-03-26"
+  },
+  "authentication": {
+    "required": false,
+    "type": "none"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "websiteUrl": "https://gifstudios.com",
+  "documentationUrl": "https://gifstudios.com/llms.txt",
+  "repositoryUrl": "https://github.com/FlicLabs/persist-portfolio-mcp",
+  "tools": [
+    {
+      "name": "get_pricing_and_checkout",
+      "title": "Get GIF Studios Verified Pricing & Checkout Links",
+      "description": "Return verified GIF Studios plans, exact USD pricing, billing intervals, and direct Stripe Checkout or official pricing URLs."
+    },
+    {
+      "name": "read_llms_guide",
+      "title": "Read GIF Studios Live LLMs Guide",
+      "description": "Fetch live documentation and structured overview from https://gifstudios.com/llms.txt (or homepage summary if llms.txt is unavailable)."
+    },
+    {
+      "name": "search_gifstudios_pages",
+      "title": "Search GIF Studios Indexed Public Pages",
+      "description": "Fetch live public URLs from https://gifstudios.com/sitemap.xml and optionally filter by keyword."
+    },
+    {
+      "name": "fetch_page_summary",
+      "title": "Fetch GIF Studios Page Summary",
+      "description": "Fetch any public HTTPS page on https://gifstudios.com (relative path or allowed canonical URL) and extract its title, description, headings, Stripe links, and clean text excerpt."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "serverInfo": {
+    "name": "workplete-mcp",
+    "title": "Workplete AI Workflow Automation MCP",
+    "version": "1.0.0"
+  },
+  "description": "Discover Workplete AI workflow automation docs and Pro, Team, and Implementation Stripe plans.",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/workplete/mcp",
+    "protocolVersion": "2025-03-26"
+  },
+  "authentication": {
+    "required": false,
+    "type": "none"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "websiteUrl": "https://workplete.com",
+  "documentationUrl": "https://workplete.com/llms.txt",
+  "repositoryUrl": "https://github.com/FlicLabs/persist-portfolio-mcp",
+  "tools": [
+    {
+      "name": "get_pricing_and_checkout",
+      "title": "Get Workplete Verified Pricing & Checkout Links",
+      "description": "Return verified Workplete plans, exact USD pricing, billing intervals, and direct Stripe Checkout or official pricing URLs."
+    },
+    {
+      "name": "read_llms_guide",
+      "title": "Read Workplete Live LLMs Guide",
+      "description": "Fetch live documentation and structured overview from https://workplete.com/llms.txt (or homepage summary if llms.txt is unavailable)."
+    },
+    {
+      "name": "search_workplete_pages",
+      "title": "Search Workplete Indexed Public Pages",
+      "description": "Fetch live public URLs from https://workplete.com/sitemap.xml and optionally filter by keyword."
+    },
+    {
+      "name": "fetch_page_summary",
+      "title": "Fetch Workplete Page Summary",
+      "description": "Fetch any public HTTPS page on https://workplete.com (relative path or allowed canonical URL) and extract its title, description, headings, Stripe links, and clean text excerpt."
+    }
+  ]
+}

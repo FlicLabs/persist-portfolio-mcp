@@ -1,0 +1,50 @@
+{
+  "name": "thesituationmonitor-mcp",
+  "title": "The Situation Monitor Live Threat MCP",
+  "version": "1.0.0",
+  "description": "Query live cybersecurity breaches, ransomware, exploited CVEs, and malicious packages over MCP.",
+  "protocolVersion": "2025-03-26",
+  "transport": "streamable-http",
+  "mcp_endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/thesituationmonitor/mcp",
+  "endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/thesituationmonitor/mcp",
+  "website_url": "https://thesituationmonitor.org",
+  "pricing_url": "https://thesituationmonitor.org/pricing",
+  "llms_txt": "https://thesituationmonitor.org/llms.txt",
+  "server_card": "https://rsio-portfolio-mcp.cuelayer.workers.dev/thesituationmonitor/.well-known/mcp/server-card.json",
+  "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/thesituationmonitor/server.json",
+  "repository": "https://github.com/FlicLabs/persist-portfolio-mcp",
+  "authentication": {
+    "type": "none"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "get_live_threat_brief",
+      "description": "Fetch live global threat level, analyst sitrep, 24h/7d stats, and active situations from thesituationmonitor.org/data/situation.json."
+    },
+    {
+      "name": "search_security_incidents",
+      "description": "Filter live security incidents, ransomware claims, CVEs, and malicious open-source packages from thesituationmonitor.org/data/situation.json."
+    },
+    {
+      "name": "get_pricing_and_checkout",
+      "description": "Return verified The Situation Monitor plans, exact USD pricing, billing intervals, and direct Stripe Checkout or official pricing URLs."
+    },
+    {
+      "name": "read_llms_guide",
+      "description": "Fetch live documentation and structured overview from https://thesituationmonitor.org/llms.txt (or homepage summary if llms.txt is unavailable)."
+    },
+    {
+      "name": "search_thesituationmonitor_pages",
+      "description": "Fetch live public URLs from https://thesituationmonitor.org/sitemap.xml and optionally filter by keyword."
+    },
+    {
+      "name": "fetch_page_summary",
+      "description": "Fetch any public HTTPS page on https://thesituationmonitor.org (relative path or allowed canonical URL) and extract its title, description, headings, Stripe links, and clean text excerpt."
+    }
+  ]
+}

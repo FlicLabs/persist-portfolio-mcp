@@ -1,0 +1,46 @@
+{
+  "name": "familyunit-mcp",
+  "title": "FamilyUnit U.S. Census Surname MCP",
+  "version": "1.0.0",
+  "description": "Lookup 162,254 U.S. Census surnames, origin guides, and FamilyUnit archive dossiers over MCP.",
+  "protocolVersion": "2025-03-26",
+  "transport": "streamable-http",
+  "mcp_endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/familyunit/mcp",
+  "endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/familyunit/mcp",
+  "website_url": "https://familyunit.org",
+  "pricing_url": "https://familyunit.org/#keepsakes",
+  "llms_txt": "https://familyunit.org/llms.txt",
+  "server_card": "https://rsio-portfolio-mcp.cuelayer.workers.dev/familyunit/.well-known/mcp/server-card.json",
+  "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/familyunit/server.json",
+  "repository": "https://github.com/FlicLabs/persist-portfolio-mcp",
+  "authentication": {
+    "type": "none"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "lookup_surname",
+      "description": "Fetch live surname meaning, U.S. Census rank/archive guide, and historical records summary from familyunit.org/<surname>."
+    },
+    {
+      "name": "get_pricing_and_checkout",
+      "description": "Return verified FamilyUnit plans, exact USD pricing, billing intervals, and direct Stripe Checkout or official pricing URLs."
+    },
+    {
+      "name": "read_llms_guide",
+      "description": "Fetch live documentation and structured overview from https://familyunit.org/llms.txt (or homepage summary if llms.txt is unavailable)."
+    },
+    {
+      "name": "search_familyunit_pages",
+      "description": "Fetch live public URLs from https://familyunit.org/sitemap.xml and optionally filter by keyword."
+    },
+    {
+      "name": "fetch_page_summary",
+      "description": "Fetch any public HTTPS page on https://familyunit.org (relative path or allowed canonical URL) and extract its title, description, headings, Stripe links, and clean text excerpt."
+    }
+  ]
+}

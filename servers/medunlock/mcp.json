@@ -1,0 +1,50 @@
+{
+  "name": "medunlock-mcp",
+  "title": "MedUnlock Orphaned Pharmacopoeia MCP",
+  "version": "1.0.0",
+  "description": "Search 1,208 FDA off-patent generic drugs, repurposing evidence, and patent data over MCP.",
+  "protocolVersion": "2025-03-26",
+  "transport": "streamable-http",
+  "mcp_endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/medunlock/mcp",
+  "endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/medunlock/mcp",
+  "website_url": "https://www.medunlock.org",
+  "pricing_url": "https://www.medunlock.org/pricing",
+  "llms_txt": "https://www.medunlock.org/llms.txt",
+  "server_card": "https://rsio-portfolio-mcp.cuelayer.workers.dev/medunlock/.well-known/mcp/server-card.json",
+  "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/medunlock/server.json",
+  "repository": "https://github.com/FlicLabs/persist-portfolio-mcp",
+  "authentication": {
+    "type": "none"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "search_generic_drugs",
+      "description": "Search 1,100+ FDA off-patent generic drug pages indexed on www.medunlock.org/sitemap.xml by molecule name or slug."
+    },
+    {
+      "name": "lookup_drug_profile",
+      "description": "Fetch live FDA generic drug uses, mechanism, clinical trials, and repurposing details from www.medunlock.org/drug/<slug>."
+    },
+    {
+      "name": "get_pricing_and_checkout",
+      "description": "Return verified MedUnlock plans, exact USD pricing, billing intervals, and direct Stripe Checkout or official pricing URLs."
+    },
+    {
+      "name": "read_llms_guide",
+      "description": "Fetch live documentation and structured overview from https://www.medunlock.org/llms.txt (or homepage summary if llms.txt is unavailable)."
+    },
+    {
+      "name": "search_medunlock_pages",
+      "description": "Fetch live public URLs from https://www.medunlock.org/sitemap.xml and optionally filter by keyword."
+    },
+    {
+      "name": "fetch_page_summary",
+      "description": "Fetch any public HTTPS page on https://www.medunlock.org (relative path or allowed canonical URL) and extract its title, description, headings, Stripe links, and clean text excerpt."
+    }
+  ]
+}

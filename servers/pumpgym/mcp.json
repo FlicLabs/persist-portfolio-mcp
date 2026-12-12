@@ -1,0 +1,42 @@
+{
+  "name": "pumpgym-mcp",
+  "title": "Pump Gym AI Fitness & Plans MCP",
+  "version": "1.0.0",
+  "description": "Search Pump Gym AI workout and diet plan guides, gym finder pages, and Stripe memberships.",
+  "protocolVersion": "2025-03-26",
+  "transport": "streamable-http",
+  "mcp_endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/pumpgym/mcp",
+  "endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/pumpgym/mcp",
+  "website_url": "https://pumpgym.in",
+  "pricing_url": "https://pumpgym.in/pricing",
+  "llms_txt": "https://pumpgym.in/llms.txt",
+  "server_card": "https://rsio-portfolio-mcp.cuelayer.workers.dev/pumpgym/.well-known/mcp/server-card.json",
+  "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/pumpgym/server.json",
+  "repository": "https://github.com/FlicLabs/persist-portfolio-mcp",
+  "authentication": {
+    "type": "none"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "get_pricing_and_checkout",
+      "description": "Return verified Pump Gym plans, exact USD pricing, billing intervals, and direct Stripe Checkout or official pricing URLs."
+    },
+    {
+      "name": "read_llms_guide",
+      "description": "Fetch live documentation and structured overview from https://pumpgym.in/llms.txt (or homepage summary if llms.txt is unavailable)."
+    },
+    {
+      "name": "search_pumpgym_pages",
+      "description": "Fetch live public URLs from https://pumpgym.in/sitemap.xml and optionally filter by keyword."
+    },
+    {
+      "name": "fetch_page_summary",
+      "description": "Fetch any public HTTPS page on https://pumpgym.in (relative path or allowed canonical URL) and extract its title, description, headings, Stripe links, and clean text excerpt."
+    }
+  ]
+}

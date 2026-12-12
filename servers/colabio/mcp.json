@@ -1,0 +1,42 @@
+{
+  "name": "colabio-mcp",
+  "title": "Colabio Engineering Workspace MCP",
+  "version": "1.0.0",
+  "description": "Search 200+ Colabio engineering workspace, time-tracking & AI team intelligence docs and plans.",
+  "protocolVersion": "2025-03-26",
+  "transport": "streamable-http",
+  "mcp_endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/colabio/mcp",
+  "endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/colabio/mcp",
+  "website_url": "https://colabio.org",
+  "pricing_url": "https://colabio.org/pricing",
+  "llms_txt": "https://colabio.org/llms.txt",
+  "server_card": "https://rsio-portfolio-mcp.cuelayer.workers.dev/colabio/.well-known/mcp/server-card.json",
+  "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/colabio/server.json",
+  "repository": "https://github.com/FlicLabs/persist-portfolio-mcp",
+  "authentication": {
+    "type": "none"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "get_pricing_and_checkout",
+      "description": "Return verified Colabio plans, exact USD pricing, billing intervals, and direct Stripe Checkout or official pricing URLs."
+    },
+    {
+      "name": "read_llms_guide",
+      "description": "Fetch live documentation and structured overview from https://colabio.org/llms.txt (or homepage summary if llms.txt is unavailable)."
+    },
+    {
+      "name": "search_colabio_pages",
+      "description": "Fetch live public URLs from https://colabio.org/sitemap.xml and optionally filter by keyword."
+    },
+    {
+      "name": "fetch_page_summary",
+      "description": "Fetch any public HTTPS page on https://colabio.org (relative path or allowed canonical URL) and extract its title, description, headings, Stripe links, and clean text excerpt."
+    }
+  ]
+}

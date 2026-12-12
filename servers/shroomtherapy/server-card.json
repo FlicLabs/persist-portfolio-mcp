@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "1.0",
+  "serverInfo": {
+    "name": "shroomtherapy-mcp",
+    "title": "ShroomTherapy 50-State Legal Guide MCP",
+    "version": "1.0.0"
+  },
+  "description": "Lookup 2026 U.S. 50-state psilocybin therapy legal guides, clinic rules, and Stripe handbooks.",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/shroomtherapy/mcp",
+    "protocolVersion": "2025-03-26"
+  },
+  "authentication": {
+    "required": false,
+    "type": "none"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "websiteUrl": "https://shroomtherapy.org",
+  "documentationUrl": "https://shroomtherapy.org/llms.txt",
+  "repositoryUrl": "https://github.com/FlicLabs/persist-portfolio-mcp",
+  "tools": [
+    {
+      "name": "lookup_state_psilocybin_law",
+      "title": "Lookup U.S. State Psilocybin Therapy Legal Status",
+      "description": "Fetch live 2026 state psilocybin therapy legal status, clinical rules, and access guidance from shroomtherapy.org/states/<state>."
+    },
+    {
+      "name": "get_pricing_and_checkout",
+      "title": "Get ShroomTherapy Verified Pricing & Checkout Links",
+      "description": "Return verified ShroomTherapy plans, exact USD pricing, billing intervals, and direct Stripe Checkout or official pricing URLs."
+    },
+    {
+      "name": "read_llms_guide",
+      "title": "Read ShroomTherapy Live LLMs Guide",
+      "description": "Fetch live documentation and structured overview from https://shroomtherapy.org/llms.txt (or homepage summary if llms.txt is unavailable)."
+    },
+    {
+      "name": "search_shroomtherapy_pages",
+      "title": "Search ShroomTherapy Indexed Public Pages",
+      "description": "Fetch live public URLs from https://shroomtherapy.org/sitemap.xml and optionally filter by keyword."
+    },
+    {
+      "name": "fetch_page_summary",
+      "title": "Fetch ShroomTherapy Page Summary",
+      "description": "Fetch any public HTTPS page on https://shroomtherapy.org (relative path or allowed canonical URL) and extract its title, description, headings, Stripe links, and clean text excerpt."
+    }
+  ]
+}

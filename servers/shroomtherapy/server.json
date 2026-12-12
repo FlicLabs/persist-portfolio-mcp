@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.fliclabs/shroomtherapy",
+  "title": "ShroomTherapy 50-State Legal Guide MCP",
+  "description": "Lookup 2026 U.S. 50-state psilocybin therapy legal guides, clinic rules, and Stripe handbooks.",
+  "version": "1.0.0",
+  "websiteUrl": "https://shroomtherapy.org",
+  "repository": {
+    "url": "https://github.com/FlicLabs/persist-portfolio-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://shroomtherapy.org/favicon.ico",
+      "mimeType": "image/x-icon"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/shroomtherapy/mcp"
+    }
+  ]
+}

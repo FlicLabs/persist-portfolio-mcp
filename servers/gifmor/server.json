@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.fliclabs/gifmor",
+  "title": "Gifmor AI GIF Pack Engine MCP",
+  "description": "Search Gifmor AI GIF pack engine guides, LiveCut stream clipping docs, and plan pricing.",
+  "version": "1.0.0",
+  "websiteUrl": "https://gifmor.com",
+  "repository": {
+    "url": "https://github.com/FlicLabs/persist-portfolio-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://gifmor.com/favicon.ico",
+      "mimeType": "image/x-icon"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/gifmor/mcp"
+    }
+  ]
+}

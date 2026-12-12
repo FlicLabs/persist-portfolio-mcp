@@ -1,0 +1,42 @@
+{
+  "name": "audiosage-mcp",
+  "title": "AudioSage Human Audio Craft & DSP MCP",
+  "version": "1.0.0",
+  "description": "Search 120+ AudioSage human audio craft, local DSP & podcast guides plus perpetual Stripe tools.",
+  "protocolVersion": "2025-03-26",
+  "transport": "streamable-http",
+  "mcp_endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/audiosage/mcp",
+  "endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/audiosage/mcp",
+  "website_url": "https://audiosage.org",
+  "pricing_url": "https://audiosage.org/pricing",
+  "llms_txt": "https://audiosage.org/llms.txt",
+  "server_card": "https://rsio-portfolio-mcp.cuelayer.workers.dev/audiosage/.well-known/mcp/server-card.json",
+  "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/audiosage/server.json",
+  "repository": "https://github.com/FlicLabs/persist-portfolio-mcp",
+  "authentication": {
+    "type": "none"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "get_pricing_and_checkout",
+      "description": "Return verified AudioSage plans, exact USD pricing, billing intervals, and direct Stripe Checkout or official pricing URLs."
+    },
+    {
+      "name": "read_llms_guide",
+      "description": "Fetch live documentation and structured overview from https://audiosage.org/llms.txt (or homepage summary if llms.txt is unavailable)."
+    },
+    {
+      "name": "search_audiosage_pages",
+      "description": "Fetch live public URLs from https://audiosage.org/sitemap.xml and optionally filter by keyword."
+    },
+    {
+      "name": "fetch_page_summary",
+      "description": "Fetch any public HTTPS page on https://audiosage.org (relative path or allowed canonical URL) and extract its title, description, headings, Stripe links, and clean text excerpt."
+    }
+  ]
+}

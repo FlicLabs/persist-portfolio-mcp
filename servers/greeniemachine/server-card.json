@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "serverInfo": {
+    "name": "greeniemachine-mcp",
+    "title": "Green Machine Sports Analytics MCP",
+    "version": "1.0.0"
+  },
+  "description": "Search Green Machine sports analytics guides, model strategy trackers, and Pro Stripe plans.",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/greeniemachine/mcp",
+    "protocolVersion": "2025-03-26"
+  },
+  "authentication": {
+    "required": false,
+    "type": "none"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "websiteUrl": "https://www.greeniemachine.com",
+  "documentationUrl": "https://www.greeniemachine.com/llms.txt",
+  "repositoryUrl": "https://github.com/FlicLabs/persist-portfolio-mcp",
+  "tools": [
+    {
+      "name": "get_pricing_and_checkout",
+      "title": "Get Green Machine Verified Pricing & Checkout Links",
+      "description": "Return verified Green Machine plans, exact USD pricing, billing intervals, and direct Stripe Checkout or official pricing URLs."
+    },
+    {
+      "name": "read_llms_guide",
+      "title": "Read Green Machine Live LLMs Guide",
+      "description": "Fetch live documentation and structured overview from https://www.greeniemachine.com/llms.txt (or homepage summary if llms.txt is unavailable)."
+    },
+    {
+      "name": "search_greeniemachine_pages",
+      "title": "Search Green Machine Indexed Public Pages",
+      "description": "Fetch live public URLs from https://www.greeniemachine.com/sitemap.xml and optionally filter by keyword."
+    },
+    {
+      "name": "fetch_page_summary",
+      "title": "Fetch Green Machine Page Summary",
+      "description": "Fetch any public HTTPS page on https://www.greeniemachine.com (relative path or allowed canonical URL) and extract its title, description, headings, Stripe links, and clean text excerpt."
+    }
+  ]
+}

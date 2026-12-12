@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.fliclabs/bloomscroll",
+  "title": "Bloomscroll Mindful Learning Feed MCP",
+  "description": "Explore Bloomscroll anti-doomscrolling learning guides and supporter Stripe plans over MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://bloomscroll.com",
+  "repository": {
+    "url": "https://github.com/FlicLabs/persist-portfolio-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://bloomscroll.com/favicon.ico",
+      "mimeType": "image/x-icon"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/bloomscroll/mcp"
+    }
+  ]
+}

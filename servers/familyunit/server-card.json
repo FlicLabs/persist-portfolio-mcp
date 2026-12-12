@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "1.0",
+  "serverInfo": {
+    "name": "familyunit-mcp",
+    "title": "FamilyUnit U.S. Census Surname MCP",
+    "version": "1.0.0"
+  },
+  "description": "Lookup 162,254 U.S. Census surnames, origin guides, and FamilyUnit archive dossiers over MCP.",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/familyunit/mcp",
+    "protocolVersion": "2025-03-26"
+  },
+  "authentication": {
+    "required": false,
+    "type": "none"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "websiteUrl": "https://familyunit.org",
+  "documentationUrl": "https://familyunit.org/llms.txt",
+  "repositoryUrl": "https://github.com/FlicLabs/persist-portfolio-mcp",
+  "tools": [
+    {
+      "name": "lookup_surname",
+      "title": "Lookup U.S. Census Surname",
+      "description": "Fetch live surname meaning, U.S. Census rank/archive guide, and historical records summary from familyunit.org/<surname>."
+    },
+    {
+      "name": "get_pricing_and_checkout",
+      "title": "Get FamilyUnit Verified Pricing & Checkout Links",
+      "description": "Return verified FamilyUnit plans, exact USD pricing, billing intervals, and direct Stripe Checkout or official pricing URLs."
+    },
+    {
+      "name": "read_llms_guide",
+      "title": "Read FamilyUnit Live LLMs Guide",
+      "description": "Fetch live documentation and structured overview from https://familyunit.org/llms.txt (or homepage summary if llms.txt is unavailable)."
+    },
+    {
+      "name": "search_familyunit_pages",
+      "title": "Search FamilyUnit Indexed Public Pages",
+      "description": "Fetch live public URLs from https://familyunit.org/sitemap.xml and optionally filter by keyword."
+    },
+    {
+      "name": "fetch_page_summary",
+      "title": "Fetch FamilyUnit Page Summary",
+      "description": "Fetch any public HTTPS page on https://familyunit.org (relative path or allowed canonical URL) and extract its title, description, headings, Stripe links, and clean text excerpt."
+    }
+  ]
+}

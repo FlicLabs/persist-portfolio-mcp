@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.fliclabs/gameofcreators",
+  "title": "Game of Creators Clipping Campaigns MCP",
+  "description": "Discover Game of Creators pay-per-view clipping & UGC campaign guides and brand plans over MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.gameofcreators.com",
+  "repository": {
+    "url": "https://github.com/FlicLabs/persist-portfolio-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.gameofcreators.com/favicon.ico",
+      "mimeType": "image/x-icon"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/gameofcreators/mcp"
+    }
+  ]
+}

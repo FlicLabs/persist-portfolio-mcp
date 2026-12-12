@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.fliclabs/congressatlas",
+  "title": "Congress Atlas 119th Congress MCP",
+  "description": "Search 119th U.S. Congress members, roll-call voting records, and lawmaking datasets over MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.congressatlas.org",
+  "repository": {
+    "url": "https://github.com/FlicLabs/persist-portfolio-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.congressatlas.org/favicon.ico",
+      "mimeType": "image/x-icon"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/congressatlas/mcp"
+    }
+  ]
+}

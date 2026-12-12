@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.fliclabs/minivanguard",
+  "title": "MiniVanguard Portfolio Analytics MCP",
+  "description": "Inspect MiniVanguard on-chain portfolio analytics pages and Pro Stripe checkout links over MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.minivanguard.com",
+  "repository": {
+    "url": "https://github.com/FlicLabs/persist-portfolio-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.minivanguard.com/favicon.ico",
+      "mimeType": "image/x-icon"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/minivanguard/mcp"
+    }
+  ]
+}

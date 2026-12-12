@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "serverInfo": {
+    "name": "vibescoded-mcp",
+    "title": "VxC (VIBESxCODED) Vibe-Coding MCP",
+    "version": "1.0.0"
+  },
+  "description": "Access VxC AI-native engineering guides and Pro, Premium, and Architecture Review Stripe plans.",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/vibescoded/mcp",
+    "protocolVersion": "2025-03-26"
+  },
+  "authentication": {
+    "required": false,
+    "type": "none"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "websiteUrl": "https://vibescoded.com",
+  "documentationUrl": "https://vibescoded.com/llms.txt",
+  "repositoryUrl": "https://github.com/FlicLabs/persist-portfolio-mcp",
+  "tools": [
+    {
+      "name": "get_pricing_and_checkout",
+      "title": "Get VxC (VIBESxCODED) Verified Pricing & Checkout Links",
+      "description": "Return verified VxC (VIBESxCODED) plans, exact USD pricing, billing intervals, and direct Stripe Checkout or official pricing URLs."
+    },
+    {
+      "name": "read_llms_guide",
+      "title": "Read VxC (VIBESxCODED) Live LLMs Guide",
+      "description": "Fetch live documentation and structured overview from https://vibescoded.com/llms.txt (or homepage summary if llms.txt is unavailable)."
+    },
+    {
+      "name": "search_vibescoded_pages",
+      "title": "Search VxC (VIBESxCODED) Indexed Public Pages",
+      "description": "Fetch live public URLs from https://vibescoded.com/sitemap.xml and optionally filter by keyword."
+    },
+    {
+      "name": "fetch_page_summary",
+      "title": "Fetch VxC (VIBESxCODED) Page Summary",
+      "description": "Fetch any public HTTPS page on https://vibescoded.com (relative path or allowed canonical URL) and extract its title, description, headings, Stripe links, and clean text excerpt."
+    }
+  ]
+}

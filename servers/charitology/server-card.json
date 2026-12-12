@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0",
+  "serverInfo": {
+    "name": "charitology-mcp",
+    "title": "Charitology Global Charity Index MCP",
+    "version": "1.0.0"
+  },
+  "description": "Query IRS 990 and 31-jurisdiction public charity registries and funding-flow studies over MCP.",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/charitology/mcp",
+    "protocolVersion": "2025-03-26"
+  },
+  "authentication": {
+    "required": false,
+    "type": "none"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "websiteUrl": "https://charitology.com",
+  "documentationUrl": "https://charitology.com/llms.txt",
+  "repositoryUrl": "https://github.com/FlicLabs/persist-portfolio-mcp",
+  "tools": [
+    {
+      "name": "list_charity_jurisdictions",
+      "title": "List Charity Registry Jurisdictions",
+      "description": "Fetch live Global Charity Index jurisdictions, dated record counts, and official registry manifests from charitology.com/api/v1/charity-index.json."
+    },
+    {
+      "name": "search_funding_flows",
+      "title": "Search Public Charity Funding Flows",
+      "description": "Search 41+ published public funding-flow datasets and case studies from charitology.com/api/v1/funding-flows.json."
+    },
+    {
+      "name": "get_pricing_and_checkout",
+      "title": "Get Charitology Verified Pricing & Checkout Links",
+      "description": "Return verified Charitology plans, exact USD pricing, billing intervals, and direct Stripe Checkout or official pricing URLs."
+    },
+    {
+      "name": "read_llms_guide",
+      "title": "Read Charitology Live LLMs Guide",
+      "description": "Fetch live documentation and structured overview from https://charitology.com/llms.txt (or homepage summary if llms.txt is unavailable)."
+    },
+    {
+      "name": "search_charitology_pages",
+      "title": "Search Charitology Indexed Public Pages",
+      "description": "Fetch live public URLs from https://charitology.com/sitemap.xml and optionally filter by keyword."
+    },
+    {
+      "name": "fetch_page_summary",
+      "title": "Fetch Charitology Page Summary",
+      "description": "Fetch any public HTTPS page on https://charitology.com (relative path or allowed canonical URL) and extract its title, description, headings, Stripe links, and clean text excerpt."
+    }
+  ]
+}
