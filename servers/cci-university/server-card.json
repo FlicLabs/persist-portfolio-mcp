@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "1.0",
+  "serverInfo": {
+    "name": "cci-university-mcp",
+    "title": "CCI University MCP",
+    "version": "1.1.0"
+  },
+  "description": "Explore creator and entrepreneurship courses, weekly projects, fees and admissions in Mumbai.",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://cci.university/api/mcp",
+    "protocolVersion": "2025-03-26"
+  },
+  "authentication": {
+    "required": false,
+    "type": "none"
+  },
+  "capabilities": {
+    "tools": {}
+  },
+  "websiteUrl": "https://cci.university",
+  "repositoryUrl": "https://github.com/FlicLabs/persist-portfolio-mcp",
+  "tools": [
+    {
+      "name": "cci_overview",
+      "description": "Get overview of CCI University's Creator and Entrepreneurship programs at Pillai College in Mumbai.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "cci_courses",
+      "description": "List CCI University programs, weekly hands-on projects, and canonical course curriculum URLs.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "cci_pricing",
+      "description": "Get verified CCI University admissions and partner options ($29 Portfolio & Admissions Review, $149 Program Seat Reservation Deposit, $499/mo Campus Hiring & Workshop Partner) with Stripe checkout links.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "cci_apply",
+      "description": "Get direct inquiry form link, pricing page, and campus location details for upcoming CCI University intakes.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "cci_steward",
+      "description": "Get open Steward and Co-Founder leadership tracks for expanding CCI University via /lead, RSIO Vision, and Persist Co-Foundathon.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  ]
+}

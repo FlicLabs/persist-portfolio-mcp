@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.fliclabs/delegatecapital",
+  "name": "io.github.FlicLabs/delegatecapital",
   "title": "DelegateCapital SPV & Waterfall MCP",
   "description": "Search DelegateCapital SPV structuring & venture waterfall guides and Stripe playbooks.",
   "version": "1.0.0",
@@ -11,8 +11,8 @@
   },
   "icons": [
     {
-      "src": "https://delegatecapital.com/favicon.ico",
-      "mimeType": "image/x-icon"
+      "src": "https://delegatecapital.com/favicon.svg",
+      "mimeType": "image/svg+xml"
     }
   ],
   "remotes": [

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "persist-portfolio-mcp",
+  "version": "1.1.0",
+  "description": "Search public records, explore startup and education resources, and compare product plans across 34 Persist Ventures MCP servers.",
+  "author": {
+    "name": "Persist Ventures",
+    "email": "security@persistventures.com"
+  },
+  "homepage": "https://github.com/FlicLabs/persist-portfolio-mcp",
+  "repository": "https://github.com/FlicLabs/persist-portfolio-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "streamable-http",
+    "public-records",
+    "startup-research",
+    "persist-ventures"
+  ]
+}

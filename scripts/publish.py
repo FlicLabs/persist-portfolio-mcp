@@ -1,0 +1,82 @@
+"""Publish missing portfolio servers, leaving all registered slugs untouched."""
+import json
+import os
+from pathlib import Path
+import subprocess
+import time
+from urllib.error import HTTPError, URLError
+from urllib.parse import quote, urlencode
+from urllib.request import urlopen
+
+REGISTRY = "https://registry.modelcontextprotocol.io"
+EXTERNAL = {"charitology", "colabio", "geminilaunch", "swissmote"}
+
+
+def get(path, allow_missing=False):
+    for attempt in range(3):
+        try:
+            with urlopen(REGISTRY + path, timeout=25) as response:
+                return json.load(response)
+        except HTTPError as error:
+            if allow_missing and error.code == 404:
+                return None
+            if attempt == 2 or error.code not in (429, 500, 502, 503, 504):
+                raise
+        except (URLError, TimeoutError):
+            if attempt == 2:
+                raise
+        time.sleep(2 ** (attempt + 1))
+
+
+def existing(manifest):
+    name = manifest["name"]
+    slug = name.split("/")[-1]
+    version = quote(manifest["version"], safe="")
+    detail = f"/v0.1/servers/{quote(name, safe='')}/versions/{version}"
+    if get(detail, allow_missing=True) is not None:
+        return name
+    if slug in EXTERNAL:
+        return "io.github.theguysaccount/" + slug
+    params = {"search": slug, "limit": 100}
+    while True:
+        page = get("/v0/servers?" + urlencode(params))
+        for item in page["servers"]:
+            other = item["server"]["name"]
+            if other.split("/")[-1].casefold() == slug.casefold():
+                return other
+        cursor = page["metadata"].get("nextCursor")
+        if not cursor:
+            return None
+        if cursor == params.get("cursor"):
+            raise RuntimeError("Registry cursor did not advance")
+        params["cursor"] = cursor
+
+
+def main():
+    selected = os.getenv("REQUESTED_SERVER") or "all"
+    files = {p.parent.name: p for p in sorted(Path("servers").glob("*/server.json"))}
+    if selected != "all":
+        if selected not in files:
+            raise SystemExit("Unknown server directory")
+        files = {selected: files[selected]}
+    failed = []
+    for slug, path in files.items():
+        try:
+            manifest = json.loads(path.read_text())
+            match = existing(manifest)
+            if match:
+                print(f"SKIP {slug} registered as {match}")
+                continue
+            print(f"VALIDATE {slug}")
+            subprocess.run(["./mcp-publisher", "validate", path], check=True, timeout=60)
+            subprocess.run(["./mcp-publisher", "publish", path], check=True, timeout=90)
+            print(f"PUBLISHED {manifest['name']}")
+        except Exception as error:
+            print(f"::error file={path}::Failed {slug}: {error}")
+            failed.append(slug)
+    if failed:
+        raise SystemExit("Failed servers: " + ", ".join(failed))
+
+
+if __name__ == "__main__":
+    main()

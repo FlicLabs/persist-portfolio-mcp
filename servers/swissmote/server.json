@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.fliclabs/swissmote",
+  "name": "io.github.FlicLabs/swissmote",
   "title": "Swissmote Technical Hiring MCP",
   "description": "Search Swissmote remote engineering hiring guides, AI screening docs, and Stripe plans.",
   "version": "1.0.0",
@@ -11,8 +11,8 @@
   },
   "icons": [
     {
-      "src": "https://www.swissmote.com/favicon.ico",
-      "mimeType": "image/x-icon"
+      "src": "https://www.swissmote.com/apple-touch-icon.png",
+      "mimeType": "image/png"
     }
   ],
   "remotes": [

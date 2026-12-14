@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.fliclabs/persist-portfolio-mcp",
+  "name": "io.github.FlicLabs/persist-portfolio-mcp",
   "title": "Persist Ventures Portfolio MCP Gateway",
-  "description": "30 zero-auth Streamable HTTP MCP servers for public datasets, guides, and verified Stripe checkout.",
-  "version": "1.0.0",
+  "description": "Portfolio gateway sample for the Prophet Ventures startup category board and prediction ledger.",
+  "version": "1.1.0",
   "websiteUrl": "https://rsio-portfolio-mcp.cuelayer.workers.dev",
   "repository": {
     "url": "https://github.com/FlicLabs/persist-portfolio-mcp",
@@ -11,8 +11,8 @@
   },
   "icons": [
     {
-      "src": "https://familyunit.org/favicon.ico",
-      "mimeType": "image/x-icon"
+      "src": "https://persist.org/pv-favicon.png",
+      "mimeType": "image/png"
     }
   ],
   "remotes": [

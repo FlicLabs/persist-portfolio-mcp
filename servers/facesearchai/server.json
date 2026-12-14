@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.FlicLabs/facesearchai",
+  "title": "FaceSearchAI MCP",
+  "description": "Review FaceSearchAI plans, API documentation, smart glasses support and device pairing.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.facesearchai.com",
+  "repository": {
+    "url": "https://github.com/FlicLabs/persist-portfolio-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.facesearchai.com/icon.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.facesearchai.com/api/mcp"
+    }
+  ]
+}

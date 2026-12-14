@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "1.0",
+  "serverInfo": {
+    "name": "facesearchai",
+    "title": "FaceSearchAI MCP",
+    "version": "1.0.0"
+  },
+  "description": "Review FaceSearchAI plans, API documentation, smart glasses support and device pairing.",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://www.facesearchai.com/api/mcp",
+    "protocolVersion": "2025-03-26"
+  },
+  "authentication": {
+    "required": false,
+    "type": "none"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": false
+    },
+    "prompts": {
+      "listChanged": false
+    }
+  },
+  "websiteUrl": "https://www.facesearchai.com",
+  "repositoryUrl": "https://github.com/FlicLabs/persist-portfolio-mcp",
+  "tools": [
+    {
+      "name": "get_pricing_and_plans",
+      "description": "Return verified 2026 Face Search AI pricing including 3 free daily searches, $5 One-Time Pass, Monthly, 33%-off Annual, and REST API Starter plans.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "describe_face_search_api",
+      "description": "Return exact REST endpoints, headers, rate limits, and curl quickstart for Face Search AI reverse face search and smart glasses scanning.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "list_supported_glasses",
+      "description": "Fetch the live list of supported Meta & AR Smart Glasses ecosystems and protocols from Face Search AI.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "start_glasses_pairing",
+      "description": "Initiate an RFC-8628 6-character HUD pairing code to link an AR smart glasses headset or wearable agent to a Face Search AI account.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "brand": {
+            "type": "string",
+            "description": "Glasses brand id (e.g. meta_rayban, mentra_os, even_realities, rokid, custom_ar)",
+            "default": "custom_ar"
+          },
+          "device_name": {
+            "type": "string",
+            "description": "Human-readable nickname shown on the user approval screen",
+            "default": "AI Agent Wearable"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  ]
+}

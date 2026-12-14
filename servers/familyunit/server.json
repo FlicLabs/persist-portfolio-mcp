@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.fliclabs/familyunit",
+  "name": "io.github.FlicLabs/familyunit",
   "title": "FamilyUnit U.S. Census Surname MCP",
   "description": "Lookup 162,254 U.S. Census surnames, origin guides, and FamilyUnit archive dossiers over MCP.",
   "version": "1.0.0",
@@ -9,12 +9,6 @@
     "url": "https://github.com/FlicLabs/persist-portfolio-mcp",
     "source": "github"
   },
-  "icons": [
-    {
-      "src": "https://familyunit.org/favicon.ico",
-      "mimeType": "image/x-icon"
-    }
-  ],
   "remotes": [
     {
       "type": "streamable-http",

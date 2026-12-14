@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.fliclabs/workplete",
+  "name": "io.github.FlicLabs/workplete",
   "title": "Workplete AI Workflow Automation MCP",
   "description": "Discover Workplete AI workflow automation docs and Pro, Team, and Implementation Stripe plans.",
   "version": "1.0.0",
@@ -9,12 +9,6 @@
     "url": "https://github.com/FlicLabs/persist-portfolio-mcp",
     "source": "github"
   },
-  "icons": [
-    {
-      "src": "https://workplete.com/favicon.ico",
-      "mimeType": "image/x-icon"
-    }
-  ],
   "remotes": [
     {
       "type": "streamable-http",

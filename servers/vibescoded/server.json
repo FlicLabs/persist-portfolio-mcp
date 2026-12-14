@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.fliclabs/vibescoded",
+  "name": "io.github.FlicLabs/vibescoded",
   "title": "VxC (VIBESxCODED) Vibe-Coding MCP",
   "description": "Access VxC AI-native engineering guides and Pro, Premium, and Architecture Review Stripe plans.",
   "version": "1.0.0",
@@ -11,8 +11,8 @@
   },
   "icons": [
     {
-      "src": "https://vibescoded.com/favicon.ico",
-      "mimeType": "image/x-icon"
+      "src": "https://vibescoded.com/favicon.svg",
+      "mimeType": "image/svg+xml"
     }
   ],
   "remotes": [

@@ -19,7 +19,7 @@
     },
     "congressatlas": {
       "type": "streamable-http",
-      "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/congressatlas/mcp"
+      "url": "https://www.congressatlas.org/api/mcp"
     },
     "prophetventures": {
       "type": "streamable-http",
@@ -120,6 +120,22 @@
     "colabio": {
       "type": "streamable-http",
       "url": "https://rsio-portfolio-mcp.cuelayer.workers.dev/colabio/mcp"
+    },
+    "americav2": {
+      "type": "streamable-http",
+      "url": "https://www.americav2.org/api/mcp"
+    },
+    "cci-university": {
+      "type": "streamable-http",
+      "url": "https://cci.university/api/mcp"
+    },
+    "chicksstarter": {
+      "type": "streamable-http",
+      "url": "https://www.chicksstarter.com/api/mcp"
+    },
+    "facesearchai": {
+      "type": "streamable-http",
+      "url": "https://www.facesearchai.com/api/mcp"
     }
   }
 }

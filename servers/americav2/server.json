@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.FlicLabs/americav2",
+  "title": "America V2 MCP",
+  "description": "Search U.S. campaign finance, foreign principal and inspector general records.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.americav2.org",
+  "repository": {
+    "url": "https://github.com/FlicLabs/persist-portfolio-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.americav2.org/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.americav2.org/api/mcp"
+    }
+  ]
+}

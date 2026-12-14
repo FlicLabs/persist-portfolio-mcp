@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.fliclabs/audiosage",
+  "name": "io.github.FlicLabs/audiosage",
   "title": "AudioSage Human Audio Craft & DSP MCP",
   "description": "Search 120+ AudioSage human audio craft, local DSP & podcast guides plus perpetual Stripe tools.",
   "version": "1.0.0",
@@ -9,12 +9,6 @@
     "url": "https://github.com/FlicLabs/persist-portfolio-mcp",
     "source": "github"
   },
-  "icons": [
-    {
-      "src": "https://audiosage.org/favicon.ico",
-      "mimeType": "image/x-icon"
-    }
-  ],
   "remotes": [
     {
       "type": "streamable-http",

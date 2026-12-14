@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "persist-portfolio-mcp",
+  "owner": {
+    "name": "Persist Ventures",
+    "email": "security@persistventures.com"
+  },
+  "metadata": {
+    "description": "Search public records, explore startup and education resources, and compare product plans across 34 Persist Ventures MCP servers.",
+    "version": "1.1.0"
+  },
+  "plugins": [
+    {
+      "name": "persist-portfolio-mcp",
+      "version": "1.1.0",
+      "description": "Search public records, explore startup and education resources, and compare product plans across 34 Persist Ventures MCP servers.",
+      "author": {
+        "name": "Persist Ventures",
+        "email": "security@persistventures.com"
+      },
+      "homepage": "https://github.com/FlicLabs/persist-portfolio-mcp",
+      "repository": "https://github.com/FlicLabs/persist-portfolio-mcp",
+      "license": "MIT",
+      "keywords": [
+        "mcp",
+        "streamable-http",
+        "public-records",
+        "startup-research",
+        "persist-ventures"
+      ],
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

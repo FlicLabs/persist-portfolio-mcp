@@ -1,11 +1,11 @@
 {
   "name": "persist-portfolio-mcp",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "gateway_url": "https://rsio-portfolio-mcp.cuelayer.workers.dev",
   "protocol_version": "2025-03-26",
   "transport": "streamable-http",
   "authentication": "none",
-  "count": 30,
+  "count": 34,
   "servers": [
     {
       "slug": "familyunit",
@@ -105,25 +105,19 @@
     {
       "slug": "congressatlas",
       "name": "Congress Atlas",
-      "server_name": "congressatlas-mcp",
-      "title": "Congress Atlas 119th Congress MCP",
-      "description": "Search 119th U.S. Congress members, roll-call voting records, and lawmaking datasets over MCP.",
+      "server_name": "congress-atlas-mcp",
+      "title": "Congress Atlas MCP",
+      "description": "Search congressional member profiles and compare U.S. House and Senate polarization over time.",
       "website_url": "https://www.congressatlas.org",
       "category": "Docs & Knowledge",
-      "mcp_endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/congressatlas/mcp",
-      "well_known_mcp": "https://rsio-portfolio-mcp.cuelayer.workers.dev/congressatlas/.well-known/mcp.json",
-      "server_card": "https://rsio-portfolio-mcp.cuelayer.workers.dev/congressatlas/.well-known/mcp/server-card.json",
-      "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/congressatlas/server.json",
-      "pricing_url": "https://www.congressatlas.org/pricing",
-      "plan_count": 3,
-      "tool_count": 6,
+      "mcp_endpoint": "https://www.congressatlas.org/api/mcp",
+      "server_json": "https://raw.githubusercontent.com/FlicLabs/persist-portfolio-mcp/main/servers/congressatlas/server.json",
+      "tool_count": 4,
       "tools": [
-        "search_congress_members",
-        "lookup_congress_member",
-        "get_pricing_and_checkout",
-        "read_llms_guide",
-        "search_congressatlas_pages",
-        "fetch_page_summary"
+        "get_atlas_overview",
+        "search_members",
+        "get_chamber_polarization",
+        "get_pricing_and_stewardship"
       ]
     },
     {
@@ -681,6 +675,78 @@
         "read_llms_guide",
         "search_colabio_pages",
         "fetch_page_summary"
+      ]
+    },
+    {
+      "slug": "americav2",
+      "name": "America V2",
+      "server_name": "americav2-civic-evidence-mcp",
+      "title": "America V2 MCP",
+      "description": "Search U.S. campaign finance, foreign principal and inspector general records.",
+      "website_url": "https://www.americav2.org",
+      "category": "Data & Search",
+      "mcp_endpoint": "https://www.americav2.org/api/mcp",
+      "server_json": "https://raw.githubusercontent.com/FlicLabs/persist-portfolio-mcp/main/servers/americav2/server.json",
+      "tool_count": 4,
+      "tools": [
+        "get_investigation_overview",
+        "search_public_records",
+        "list_top_contractor_pacs",
+        "get_steward_tracks"
+      ]
+    },
+    {
+      "slug": "cci-university",
+      "name": "CCI University",
+      "server_name": "cci-university-mcp",
+      "title": "CCI University MCP",
+      "description": "Explore creator and entrepreneurship courses, weekly projects, fees and admissions in Mumbai.",
+      "website_url": "https://cci.university",
+      "category": "Docs & Knowledge",
+      "mcp_endpoint": "https://cci.university/api/mcp",
+      "server_json": "https://raw.githubusercontent.com/FlicLabs/persist-portfolio-mcp/main/servers/cci-university/server.json",
+      "tool_count": 5,
+      "tools": [
+        "cci_overview",
+        "cci_courses",
+        "cci_pricing",
+        "cci_apply",
+        "cci_steward"
+      ]
+    },
+    {
+      "slug": "chicksstarter",
+      "name": "ChickStarter",
+      "server_name": "chicksstarter-mcp",
+      "title": "ChickStarter MCP",
+      "description": "Explore pitch kits, listing options and sponsorships for women-led startups.",
+      "website_url": "https://www.chicksstarter.com",
+      "category": "Payments & Commerce",
+      "mcp_endpoint": "https://www.chicksstarter.com/api/mcp",
+      "server_json": "https://raw.githubusercontent.com/FlicLabs/persist-portfolio-mcp/main/servers/chicksstarter/server.json",
+      "tool_count": 3,
+      "tools": [
+        "get_pricing_and_checkout",
+        "get_platform_overview",
+        "read_llms_guide"
+      ]
+    },
+    {
+      "slug": "facesearchai",
+      "name": "FaceSearchAI",
+      "server_name": "facesearchai",
+      "title": "FaceSearchAI MCP",
+      "description": "Review FaceSearchAI plans, API documentation, smart glasses support and device pairing.",
+      "website_url": "https://www.facesearchai.com",
+      "category": "Agent Workflows",
+      "mcp_endpoint": "https://www.facesearchai.com/api/mcp",
+      "server_json": "https://raw.githubusercontent.com/FlicLabs/persist-portfolio-mcp/main/servers/facesearchai/server.json",
+      "tool_count": 4,
+      "tools": [
+        "get_pricing_and_plans",
+        "describe_face_search_api",
+        "list_supported_glasses",
+        "start_glasses_pairing"
       ]
     }
   ]

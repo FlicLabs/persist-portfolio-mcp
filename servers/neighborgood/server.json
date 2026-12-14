@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.fliclabs/neighborgood",
+  "name": "io.github.FlicLabs/neighborgood",
   "title": "NeighborGood Local Community Hub MCP",
   "description": "Search NeighborGood neighborhood activity guides and Plus/Local Sponsor Stripe plans over MCP.",
   "version": "1.0.0",
@@ -11,8 +11,8 @@
   },
   "icons": [
     {
-      "src": "https://neighborgood.io/favicon.ico",
-      "mimeType": "image/x-icon"
+      "src": "https://neighborgood.io/apple-touch-icon.png",
+      "mimeType": "image/png"
     }
   ],
   "remotes": [

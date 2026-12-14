@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.fliclabs/geminilaunch",
+  "name": "io.github.FlicLabs/geminilaunch",
   "title": "GeminiLaunch AI Site Publishing MCP",
   "description": "Explore GeminiLaunch AI website publishing guides, custom domain workflows, and hosting plans.",
   "version": "1.0.0",
@@ -9,12 +9,6 @@
     "url": "https://github.com/FlicLabs/persist-portfolio-mcp",
     "source": "github"
   },
-  "icons": [
-    {
-      "src": "https://geminilaunch.vercel.app/favicon.ico",
-      "mimeType": "image/x-icon"
-    }
-  ],
   "remotes": [
     {
       "type": "streamable-http",

@@ -1,0 +1,17 @@
+{
+  "name": "persist-portfolio-mcp",
+  "owner": {
+    "name": "Persist Ventures",
+    "email": "security@persistventures.com"
+  },
+  "metadata": {
+    "description": "Search public records, explore startup and education resources, and compare product plans across 34 Persist Ventures MCP servers."
+  },
+  "plugins": [
+    {
+      "name": "persist-portfolio-mcp",
+      "source": ".",
+      "description": "Search public records, explore startup and education resources, and compare product plans across 34 Persist Ventures MCP servers."
+    }
+  ]
+}

@@ -1,8 +1,12 @@
-# Persist Ventures Portfolio MCP Gateway
+# Persist Ventures Portfolio MCP
 
-30 live, zero-auth **Streamable HTTP MCP** servers (`JSON-RPC 2.0`, `protocolVersion: 2025-03-26`, zero cookies) hosted on Cloudflare Workers at [`https://rsio-portfolio-mcp.cuelayer.workers.dev`](https://rsio-portfolio-mcp.cuelayer.workers.dev).
+Connect to 34 public Streamable HTTP servers. The client configurations use 29 gateway routes and five native endpoints, including Congress Atlas. Use the table below to connect just the service you need.
 
-Every server executes real live HTTP lookups against its public website/API/sitemap/JSON feeds and returns verified official pricing and Stripe Checkout URLs.
+## Install the plugin
+
+For Claude Code, run `/plugin marketplace add FlicLabs/persist-portfolio-mcp`, then `/plugin install persist-portfolio-mcp@persist-portfolio-mcp`. The repository also includes Codex and Cursor plugin manifests, an Open Agent Plugins 1.0.0 manifest and an Agent Skill.
+
+The full plugin configures all 34 servers. Requests go to the selected remote service. Review its data practices before sending information. [Persist privacy policy](https://persist.org/privacy-policy).
 
 ## Quick Install (Pick Any Server `<slug>`)
 
@@ -33,7 +37,7 @@ codex mcp add prophetventures --url https://rsio-portfolio-mcp.cuelayer.workers.
 npx skills add FlicLabs/persist-portfolio-mcp
 ```
 
-## All 30 Live Streamable HTTP MCP Endpoints
+## All 34 Live Streamable HTTP MCP Endpoints
 
 | App | Category | Tools | Streamable HTTP Endpoint | Links |
 | --- | --- | ---: | --- | --- |
@@ -41,7 +45,7 @@ npx skills add FlicLabs/persist-portfolio-mcp
 | **Charitology** | Docs & Knowledge | `6` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/charitology/mcp` | [site](https://charitology.com) · [server.json](servers/charitology/server.json) |
 | **MedUnlock** | Docs & Knowledge | `6` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/medunlock/mcp` | [site](https://www.medunlock.org) · [server.json](servers/medunlock/server.json) |
 | **FraudBad** | Docs & Knowledge | `6` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/fraudbad/mcp` | [site](https://fraudbad.com) · [server.json](servers/fraudbad/server.json) |
-| **Congress Atlas** | Docs & Knowledge | `6` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/congressatlas/mcp` | [site](https://www.congressatlas.org) · [server.json](servers/congressatlas/server.json) |
+| **Congress Atlas** | Docs & Knowledge | `4` | `https://www.congressatlas.org/api/mcp` | [site](https://www.congressatlas.org) · [server.json](servers/congressatlas/server.json) |
 | **Prophet Ventures (Idea Locator)** | Docs & Knowledge | `6` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/prophetventures/mcp` | [site](https://prophetventures.org) · [server.json](servers/prophetventures/server.json) |
 | **The Situation Monitor** | Developer Tools | `6` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/thesituationmonitor/mcp` | [site](https://thesituationmonitor.org) · [server.json](servers/thesituationmonitor/server.json) |
 | **GeminiLaunch** | Cloud & Infrastructure | `4` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/geminilaunch/mcp` | [site](https://geminilaunch.com) · [server.json](servers/geminilaunch/server.json) |
@@ -67,13 +71,23 @@ npx skills add FlicLabs/persist-portfolio-mcp
 | **AudioSage** | Developer Tools | `4` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/audiosage/mcp` | [site](https://audiosage.org) · [server.json](servers/audiosage/server.json) |
 | **Workplete** | Agent Workflows | `4` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/workplete/mcp` | [site](https://workplete.com) · [server.json](servers/workplete/server.json) |
 | **Colabio** | Developer Tools | `4` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/colabio/mcp` | [site](https://colabio.org) · [server.json](servers/colabio/server.json) |
+| **America V2** | Data & Search | `4` | `https://www.americav2.org/api/mcp` | [site](https://www.americav2.org) · [server.json](servers/americav2/server.json) |
+| **CCI University** | Docs & Knowledge | `5` | `https://cci.university/api/mcp` | [site](https://cci.university) · [server.json](servers/cci-university/server.json) |
+| **ChickStarter** | Payments & Commerce | `3` | `https://www.chicksstarter.com/api/mcp` | [site](https://www.chicksstarter.com) · [server.json](servers/chicksstarter/server.json) |
+| **FaceSearchAI** | Agent Workflows | `4` | `https://www.facesearchai.com/api/mcp` | [site](https://www.facesearchai.com) · [server.json](servers/facesearchai/server.json) |
+
+## Registry publication
+
+Run `python3 scripts/validate.py` and `mcp-publisher validate servers/<slug>/server.json` before release. The registry workflow accepts a directory slug or `all` on main and runs automatically for version tags. It skips registered slugs across namespaces. The root `server.json` is a single gateway example and is excluded from publication.
 
 ## Machine-Readable Discovery
+
+Use the repository manifests for native endpoints. The following gateway URLs apply only to gateway routes.
 
 - Gateway JSON Index: `https://rsio-portfolio-mcp.cuelayer.workers.dev/index.json`
 - Per-App Well-Known Manifest: `https://rsio-portfolio-mcp.cuelayer.workers.dev/<slug>/.well-known/mcp.json`
 - Per-App Server Card: `https://rsio-portfolio-mcp.cuelayer.workers.dev/<slug>/.well-known/mcp/server-card.json`
-- Per-App Official Registry Manifest (`2025-12-11`): `https://rsio-portfolio-mcp.cuelayer.workers.dev/<slug>/server.json`
+- Gateway Manifest (`2025-12-11`): `https://rsio-portfolio-mcp.cuelayer.workers.dev/<slug>/server.json`
 - Full Repository Catalog: [`catalog.json`](catalog.json)
 
 ## License

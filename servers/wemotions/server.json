@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.fliclabs/wemotions",
+  "name": "io.github.FlicLabs/wemotions",
   "title": "WeMotions Video Reflection App MCP",
   "description": "Search WeMotions video reply & reflection guides and Pro Stripe subscription links over MCP.",
   "version": "1.0.0",
@@ -11,8 +11,8 @@
   },
   "icons": [
     {
-      "src": "https://www.wemotions.app/favicon.ico",
-      "mimeType": "image/x-icon"
+      "src": "https://www.wemotions.app/apple-touch-icon.png",
+      "mimeType": "image/png"
     }
   ],
   "remotes": [

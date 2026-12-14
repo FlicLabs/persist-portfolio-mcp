@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.fliclabs/mememates",
+  "name": "io.github.FlicLabs/mememates",
   "title": "MemeMates Humor & Meme Studio MCP",
   "description": "Search MemeMates meme matching & humor community guides and Pro/Sponsor Stripe plans over MCP.",
   "version": "1.0.0",
@@ -9,12 +9,6 @@
     "url": "https://github.com/FlicLabs/persist-portfolio-mcp",
     "source": "github"
   },
-  "icons": [
-    {
-      "src": "https://www.mememates.org/favicon.ico",
-      "mimeType": "image/x-icon"
-    }
-  ],
   "remotes": [
     {
       "type": "streamable-http",

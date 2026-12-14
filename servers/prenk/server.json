@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.fliclabs/prenk",
+  "name": "io.github.FlicLabs/prenk",
   "title": "PRENK AI Voice Call Studio MCP",
   "description": "Discover PRENK live AI voice prank workflows, story catalog docs, and calling plans over MCP.",
   "version": "1.0.0",
@@ -11,8 +11,8 @@
   },
   "icons": [
     {
-      "src": "https://prenk.org/favicon.ico",
-      "mimeType": "image/x-icon"
+      "src": "https://prenk.org/favicon.svg",
+      "mimeType": "image/svg+xml"
     }
   ],
   "remotes": [

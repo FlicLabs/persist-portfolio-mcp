@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.fliclabs/fraudbad",
+  "name": "io.github.FlicLabs/fraudbad",
   "title": "FraudBad Government Spending Fraud MCP",
   "description": "Query 50-state U.S. government spending fraud cases and OIG/DOJ/GAO improper payment ledgers.",
   "version": "1.0.0",
@@ -11,8 +11,8 @@
   },
   "icons": [
     {
-      "src": "https://fraudbad.com/favicon.ico",
-      "mimeType": "image/x-icon"
+      "src": "https://fraudbad.com/favicon.svg",
+      "mimeType": "image/svg+xml"
     }
   ],
   "remotes": [

@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.fliclabs/teethsi",
+  "name": "io.github.FlicLabs/teethsi",
   "title": "Teethsi AI Smile & Veneer Preview MCP",
   "description": "Search Teethsi AI veneer & smile preview guides and direct Stripe pass checkout links.",
   "version": "1.0.0",
@@ -9,12 +9,6 @@
     "url": "https://github.com/FlicLabs/persist-portfolio-mcp",
     "source": "github"
   },
-  "icons": [
-    {
-      "src": "https://www.teethsi.com/favicon.ico",
-      "mimeType": "image/x-icon"
-    }
-  ],
   "remotes": [
     {
       "type": "streamable-http",

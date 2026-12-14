@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.fliclabs/charitology",
+  "name": "io.github.FlicLabs/charitology",
   "title": "Charitology Global Charity Index MCP",
   "description": "Query IRS 990 and 31-jurisdiction public charity registries and funding-flow studies over MCP.",
   "version": "1.0.0",
@@ -11,8 +11,8 @@
   },
   "icons": [
     {
-      "src": "https://charitology.com/favicon.ico",
-      "mimeType": "image/x-icon"
+      "src": "https://charitology.com/favicon.svg",
+      "mimeType": "image/svg+xml"
     }
   ],
   "remotes": [

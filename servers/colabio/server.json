@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.fliclabs/colabio",
+  "name": "io.github.FlicLabs/colabio",
   "title": "Colabio Engineering Workspace MCP",
   "description": "Search 200+ Colabio engineering workspace, time-tracking & AI team intelligence docs and plans.",
   "version": "1.0.0",
@@ -9,12 +9,6 @@
     "url": "https://github.com/FlicLabs/persist-portfolio-mcp",
     "source": "github"
   },
-  "icons": [
-    {
-      "src": "https://colabio.org/colabio-logo-512.png",
-      "mimeType": "image/png"
-    }
-  ],
   "remotes": [
     {
       "type": "streamable-http",

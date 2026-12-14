@@ -5,13 +5,26 @@ on:
     branches: [main]
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          python-version: "3.12"
-      - name: Validate JSON manifests and SKILL.md
+          persist-credentials: false
+      - name: Check every JSON file, client configurations and skill
         run: python3 scripts/validate.py
+      - name: Validate each server against the official registry
+        run: |
+          set -euo pipefail
+          archive=mcp-publisher_linux_amd64.tar.gz
+          curl -fsSL --retry 3 "https://github.com/modelcontextprotocol/registry/releases/download/v1.8.26/$archive" -o "$archive"
+          echo "0236fbded8db89b856ac1497158895350e29343e57d6106647ee30cd570af2e6  $archive" | sha256sum -c -
+          tar xzf "$archive" mcp-publisher
+          for file in server.json servers/*/server.json; do
+            echo "Checking $file"
+            ./mcp-publisher validate "$file"
+          done

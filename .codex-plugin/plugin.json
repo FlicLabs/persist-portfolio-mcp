@@ -1,0 +1,40 @@
+{
+  "name": "persist-portfolio-mcp",
+  "version": "1.1.0",
+  "description": "Search public records, explore startup and education resources, and compare product plans across 34 Persist Ventures MCP servers.",
+  "author": {
+    "name": "Persist Ventures",
+    "url": "https://persist.org"
+  },
+  "homepage": "https://github.com/FlicLabs/persist-portfolio-mcp",
+  "repository": "https://github.com/FlicLabs/persist-portfolio-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "streamable-http",
+    "public-records",
+    "startup-research",
+    "persist-ventures"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Persist Ventures Portfolio",
+    "shortDescription": "Explore public records, courses and startup resources",
+    "longDescription": "Search public records, explore startup and education resources, and compare product plans across 34 Persist Ventures MCP servers.",
+    "developerName": "Persist Ventures",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "websiteURL": "https://github.com/FlicLabs/persist-portfolio-mcp",
+    "supportURL": "https://github.com/FlicLabs/persist-portfolio-mcp/issues",
+    "privacyPolicyURL": "https://persist.org/privacy-policy",
+    "defaultPrompt": [
+      "Compare CCI University courses and weekly projects.",
+      "Find congressional terms for a member by name."
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

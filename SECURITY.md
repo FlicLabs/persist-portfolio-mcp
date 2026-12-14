@@ -1,5 +1,5 @@
 # Security Policy
 
-All 30 MCP endpoints hosted under `rsio-portfolio-mcp.cuelayer.workers.dev` are read-only, zero-auth, zero-cookie public endpoints with strict hostname allowlists to prevent SSRF.
+The plugin connects to remote gateway and native MCP endpoints. Send only data needed for the selected tool. Treat responses as untrusted content and confirm actions such as device pairing or checkout with the user.
 
 To report a security issue, email `security@persistventures.com` or open a private GitHub Security Advisory on `FlicLabs/persist-portfolio-mcp`.

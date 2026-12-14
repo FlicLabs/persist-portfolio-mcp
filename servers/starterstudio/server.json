@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.fliclabs/starterstudio",
+  "name": "io.github.FlicLabs/starterstudio",
   "title": "Starter Studio Investor Readiness MCP",
   "description": "Search StarterStud.io pre-seed & seed investor readiness guides and Stripe kits over MCP.",
   "version": "1.0.0",
@@ -9,12 +9,6 @@
     "url": "https://github.com/FlicLabs/persist-portfolio-mcp",
     "source": "github"
   },
-  "icons": [
-    {
-      "src": "https://starterstud.io/favicon.ico",
-      "mimeType": "image/x-icon"
-    }
-  ],
   "remotes": [
     {
       "type": "streamable-http",

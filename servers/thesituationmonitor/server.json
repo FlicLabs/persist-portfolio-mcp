@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.fliclabs/thesituationmonitor",
+  "name": "io.github.FlicLabs/thesituationmonitor",
   "title": "The Situation Monitor Live Threat MCP",
   "description": "Query live cybersecurity breaches, ransomware, exploited CVEs, and malicious packages over MCP.",
   "version": "1.0.0",
@@ -11,8 +11,8 @@
   },
   "icons": [
     {
-      "src": "https://thesituationmonitor.org/favicon.ico",
-      "mimeType": "image/x-icon"
+      "src": "https://thesituationmonitor.org/apple-touch-icon.png",
+      "mimeType": "image/png"
     }
   ],
   "remotes": [
