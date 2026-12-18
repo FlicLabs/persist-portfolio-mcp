@@ -3,7 +3,7 @@
   "name": "io.github.FlicLabs/vibescoded",
   "title": "VxC (VIBESxCODED) Vibe-Coding MCP",
   "description": "Access VxC AI-native engineering guides and Pro, Premium, and Architecture Review Stripe plans.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://vibescoded.com",
   "repository": {
     "url": "https://github.com/FlicLabs/persist-portfolio-mcp",

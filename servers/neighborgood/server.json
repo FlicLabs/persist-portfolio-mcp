@@ -3,7 +3,7 @@
   "name": "io.github.FlicLabs/neighborgood",
   "title": "NeighborGood Local Community Hub MCP",
   "description": "Search NeighborGood neighborhood activity guides and Plus/Local Sponsor Stripe plans over MCP.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://neighborgood.io",
   "repository": {
     "url": "https://github.com/FlicLabs/persist-portfolio-mcp",

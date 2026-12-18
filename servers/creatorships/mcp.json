@@ -1,7 +1,7 @@
 {
   "name": "creatorships-mcp",
   "title": "Creatorships Creator Discovery MCP",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Discover Creatorships AI influencer analytics docs and Individual/Agency Stripe plans over MCP.",
   "protocolVersion": "2025-03-26",
   "transport": "streamable-http",
@@ -27,6 +27,10 @@
       "description": "Return verified Creatorships plans, exact USD pricing, billing intervals, and direct Stripe Checkout or official pricing URLs."
     },
     {
+      "name": "prepare_checkout",
+      "description": "When the user selects a plan from get_pricing_and_checkout, return that exact offer, price, renewal terms and hosted link for their review. Does not purchase, enroll or charge anyone."
+    },
+    {
       "name": "read_llms_guide",
       "description": "Fetch live documentation and structured overview from https://www.creatorships.org/llms.txt (or homepage summary if llms.txt is unavailable)."
     },
@@ -36,7 +40,7 @@
     },
     {
       "name": "fetch_page_summary",
-      "description": "Fetch any public HTTPS page on https://www.creatorships.org (relative path or allowed canonical URL) and extract its title, description, headings, Stripe links, and clean text excerpt."
+      "description": "Summarize a public HTML page on https://www.creatorships.org. Use a path without query parameters. Data feeds, APIs, accounts and checkout routes are excluded."
     }
   ]
 }

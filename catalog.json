@@ -1,6 +1,6 @@
 {
   "name": "persist-portfolio-mcp",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "gateway_url": "https://rsio-portfolio-mcp.cuelayer.workers.dev",
   "protocol_version": "2025-03-26",
   "transport": "streamable-http",
@@ -21,10 +21,11 @@
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/familyunit/server.json",
       "pricing_url": "https://familyunit.org/#keepsakes",
       "plan_count": 2,
-      "tool_count": 5,
+      "tool_count": 6,
       "tools": [
         "lookup_surname",
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_familyunit_pages",
         "fetch_page_summary"
@@ -44,11 +45,12 @@
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/charitology/server.json",
       "pricing_url": "https://charitology.com/",
       "plan_count": 2,
-      "tool_count": 6,
+      "tool_count": 7,
       "tools": [
         "list_charity_jurisdictions",
         "search_funding_flows",
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_charitology_pages",
         "fetch_page_summary"
@@ -68,11 +70,12 @@
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/medunlock/server.json",
       "pricing_url": "https://www.medunlock.org/pricing",
       "plan_count": 2,
-      "tool_count": 6,
+      "tool_count": 7,
       "tools": [
         "search_generic_drugs",
         "lookup_drug_profile",
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_medunlock_pages",
         "fetch_page_summary"
@@ -92,11 +95,12 @@
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/fraudbad/server.json",
       "pricing_url": "https://fraudbad.com/pricing",
       "plan_count": 3,
-      "tool_count": 6,
+      "tool_count": 7,
       "tools": [
         "lookup_state_fraud",
         "search_fraud_cases",
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_fraudbad_pages",
         "fetch_page_summary"
@@ -134,11 +138,12 @@
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/prophetventures/server.json",
       "pricing_url": "https://prophetventures.org/pricing",
       "plan_count": 3,
-      "tool_count": 6,
+      "tool_count": 7,
       "tools": [
         "query_ripeness_board",
         "read_prediction_ledger",
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_prophetventures_pages",
         "fetch_page_summary"
@@ -158,11 +163,12 @@
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/thesituationmonitor/server.json",
       "pricing_url": "https://thesituationmonitor.org/pricing",
       "plan_count": 3,
-      "tool_count": 6,
+      "tool_count": 7,
       "tools": [
         "get_live_threat_brief",
         "search_security_incidents",
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_thesituationmonitor_pages",
         "fetch_page_summary"
@@ -182,9 +188,10 @@
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/geminilaunch/server.json",
       "pricing_url": "https://geminilaunch.vercel.app/pricing",
       "plan_count": 4,
-      "tool_count": 4,
+      "tool_count": 5,
       "tools": [
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_geminilaunch_pages",
         "fetch_page_summary"
@@ -204,9 +211,10 @@
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/gameofcreators/server.json",
       "pricing_url": "https://www.gameofcreators.com/pricing",
       "plan_count": 4,
-      "tool_count": 4,
+      "tool_count": 5,
       "tools": [
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_gameofcreators_pages",
         "fetch_page_summary"
@@ -226,9 +234,10 @@
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/gifstudios/server.json",
       "pricing_url": "https://gifstudios.com/pricing",
       "plan_count": 3,
-      "tool_count": 4,
+      "tool_count": 5,
       "tools": [
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_gifstudios_pages",
         "fetch_page_summary"
@@ -248,9 +257,10 @@
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/gifmor/server.json",
       "pricing_url": "https://gifmor.com/pricing",
       "plan_count": 4,
-      "tool_count": 4,
+      "tool_count": 5,
       "tools": [
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_gifmor_pages",
         "fetch_page_summary"
@@ -270,9 +280,10 @@
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/swissmote/server.json",
       "pricing_url": "https://www.swissmote.com/pricing",
       "plan_count": 3,
-      "tool_count": 4,
+      "tool_count": 5,
       "tools": [
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_swissmote_pages",
         "fetch_page_summary"
@@ -292,9 +303,10 @@
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/mahaos/server.json",
       "pricing_url": "https://www.mahaos.org/pricing",
       "plan_count": 2,
-      "tool_count": 4,
+      "tool_count": 5,
       "tools": [
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_mahaos_pages",
         "fetch_page_summary"
@@ -314,9 +326,10 @@
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/greeniemachine/server.json",
       "pricing_url": "https://www.greeniemachine.com/pricing",
       "plan_count": 2,
-      "tool_count": 4,
+      "tool_count": 5,
       "tools": [
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_greeniemachine_pages",
         "fetch_page_summary"
@@ -336,9 +349,10 @@
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/prenk/server.json",
       "pricing_url": "https://prenk.org/pricing",
       "plan_count": 3,
-      "tool_count": 4,
+      "tool_count": 5,
       "tools": [
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_prenk_pages",
         "fetch_page_summary"
@@ -349,7 +363,7 @@
       "name": "Pump Gym",
       "server_name": "pumpgym-mcp",
       "title": "Pump Gym AI Fitness & Plans MCP",
-      "description": "Search Pump Gym AI workout and diet plan guides, gym finder pages, and Stripe memberships.",
+      "description": "Find Pump Gym workout guides and compare the 14-day starter pass with training plans.",
       "website_url": "https://pumpgym.in",
       "category": "Payments & Commerce",
       "mcp_endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/pumpgym/mcp",
@@ -357,10 +371,11 @@
       "server_card": "https://rsio-portfolio-mcp.cuelayer.workers.dev/pumpgym/.well-known/mcp/server-card.json",
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/pumpgym/server.json",
       "pricing_url": "https://pumpgym.in/pricing",
-      "plan_count": 3,
-      "tool_count": 4,
+      "plan_count": 4,
+      "tool_count": 5,
       "tools": [
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_pumpgym_pages",
         "fetch_page_summary"
@@ -380,9 +395,10 @@
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/teethsi/server.json",
       "pricing_url": "https://www.teethsi.com/pricing",
       "plan_count": 3,
-      "tool_count": 4,
+      "tool_count": 5,
       "tools": [
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_teethsi_pages",
         "fetch_page_summary"
@@ -402,9 +418,10 @@
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/bloomscroll/server.json",
       "pricing_url": "https://bloomscroll.com/pricing",
       "plan_count": 3,
-      "tool_count": 4,
+      "tool_count": 5,
       "tools": [
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_bloomscroll_pages",
         "fetch_page_summary"
@@ -424,9 +441,10 @@
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/creatorships/server.json",
       "pricing_url": "https://www.creatorships.org/pricing",
       "plan_count": 2,
-      "tool_count": 4,
+      "tool_count": 5,
       "tools": [
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_creatorships_pages",
         "fetch_page_summary"
@@ -446,9 +464,10 @@
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/neighborgood/server.json",
       "pricing_url": "https://neighborgood.io/pricing",
       "plan_count": 3,
-      "tool_count": 4,
+      "tool_count": 5,
       "tools": [
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_neighborgood_pages",
         "fetch_page_summary"
@@ -468,9 +487,10 @@
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/wemotions/server.json",
       "pricing_url": "https://www.wemotions.app/pricing",
       "plan_count": 2,
-      "tool_count": 4,
+      "tool_count": 5,
       "tools": [
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_wemotions_pages",
         "fetch_page_summary"
@@ -490,9 +510,10 @@
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/mememates/server.json",
       "pricing_url": "https://www.mememates.org/pricing",
       "plan_count": 3,
-      "tool_count": 4,
+      "tool_count": 5,
       "tools": [
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_mememates_pages",
         "fetch_page_summary"
@@ -503,19 +524,20 @@
       "name": "ShroomTherapy",
       "server_name": "shroomtherapy-mcp",
       "title": "ShroomTherapy 50-State Legal Guide MCP",
-      "description": "Lookup 2026 U.S. 50-state psilocybin therapy legal guides, clinic rules, and Stripe handbooks.",
+      "description": "Find state psilocybin policy guides, patient worksheets and listing terms for licensed providers.",
       "website_url": "https://shroomtherapy.org",
       "category": "Docs & Knowledge",
       "mcp_endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/shroomtherapy/mcp",
       "well_known_mcp": "https://rsio-portfolio-mcp.cuelayer.workers.dev/shroomtherapy/.well-known/mcp.json",
       "server_card": "https://rsio-portfolio-mcp.cuelayer.workers.dev/shroomtherapy/.well-known/mcp/server-card.json",
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/shroomtherapy/server.json",
-      "pricing_url": "https://shroomtherapy.org/pricing",
+      "pricing_url": "https://shroomtherapy.org/partners",
       "plan_count": 3,
-      "tool_count": 5,
+      "tool_count": 6,
       "tools": [
         "lookup_state_psilocybin_law",
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_shroomtherapy_pages",
         "fetch_page_summary"
@@ -526,19 +548,20 @@
       "name": "DelegateCapital",
       "server_name": "delegatecapital-mcp",
       "title": "DelegateCapital SPV & Waterfall MCP",
-      "description": "Search DelegateCapital SPV structuring & venture waterfall guides and Stripe playbooks.",
+      "description": "Explore special purpose vehicles, waterfall guides, general partner checklists and sponsor options.",
       "website_url": "https://delegatecapital.com",
       "category": "Payments & Commerce",
       "mcp_endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/delegatecapital/mcp",
       "well_known_mcp": "https://rsio-portfolio-mcp.cuelayer.workers.dev/delegatecapital/.well-known/mcp.json",
       "server_card": "https://rsio-portfolio-mcp.cuelayer.workers.dev/delegatecapital/.well-known/mcp/server-card.json",
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/delegatecapital/server.json",
-      "pricing_url": "https://delegatecapital.com/pricing",
+      "pricing_url": "https://delegatecapital.com/sponsor",
       "plan_count": 3,
-      "tool_count": 5,
+      "tool_count": 6,
       "tools": [
         "search_spv_guides",
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_delegatecapital_pages",
         "fetch_page_summary"
@@ -558,10 +581,11 @@
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/starterstudio/server.json",
       "pricing_url": "https://starterstud.io/pricing/",
       "plan_count": 3,
-      "tool_count": 5,
+      "tool_count": 6,
       "tools": [
         "search_fundraising_guides",
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_starterstudio_pages",
         "fetch_page_summary"
@@ -581,9 +605,10 @@
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/vibescoded/server.json",
       "pricing_url": "https://vibescoded.com/pricing",
       "plan_count": 3,
-      "tool_count": 4,
+      "tool_count": 5,
       "tools": [
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_vibescoded_pages",
         "fetch_page_summary"
@@ -603,9 +628,10 @@
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/minivanguard/server.json",
       "pricing_url": "https://www.minivanguard.com/pricing",
       "plan_count": 2,
-      "tool_count": 4,
+      "tool_count": 5,
       "tools": [
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_minivanguard_pages",
         "fetch_page_summary"
@@ -625,9 +651,10 @@
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/audiosage/server.json",
       "pricing_url": "https://audiosage.org/pricing",
       "plan_count": 9,
-      "tool_count": 4,
+      "tool_count": 5,
       "tools": [
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_audiosage_pages",
         "fetch_page_summary"
@@ -647,9 +674,10 @@
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/workplete/server.json",
       "pricing_url": "https://workplete.com/pricing",
       "plan_count": 3,
-      "tool_count": 4,
+      "tool_count": 5,
       "tools": [
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_workplete_pages",
         "fetch_page_summary"
@@ -669,9 +697,10 @@
       "server_json": "https://rsio-portfolio-mcp.cuelayer.workers.dev/colabio/server.json",
       "pricing_url": "https://colabio.org/pricing",
       "plan_count": 4,
-      "tool_count": 4,
+      "tool_count": 5,
       "tools": [
         "get_pricing_and_checkout",
+        "prepare_checkout",
         "read_llms_guide",
         "search_colabio_pages",
         "fetch_page_summary"

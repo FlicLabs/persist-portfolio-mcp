@@ -1,4 +1,4 @@
-"""Publish missing portfolio servers, leaving all registered slugs untouched."""
+"""Publish missing servers or explicitly upgrade verified gateway registrations."""
 import json
 import os
 from pathlib import Path
@@ -52,10 +52,33 @@ def existing(manifest):
         params["cursor"] = cursor
 
 
+def gateway_update(slug, manifest):
+    """Only allow the reviewed release over a matching, active registration."""
+    name = "io.github.FlicLabs/" + slug
+    remote = [{"type": "streamable-http",
+               "url": f"https://rsio-portfolio-mcp.cuelayer.workers.dev/{slug}/mcp"}]
+    if slug in EXTERNAL or manifest["remotes"] != remote:
+        return False
+    if manifest["name"] != name or manifest["version"] != "1.1.0":
+        raise ValueError("Unexpected release or namespace")
+    record = get(f"/v0.1/servers/{quote(name, safe='')}/versions/latest")
+    current = record["server"]
+    metadata = record["_meta"]["io.modelcontextprotocol.registry/official"]
+    if (current["name"] != name or current["remotes"] != remote
+            or not metadata["isLatest"] or metadata["status"] != "active"):
+        raise ValueError("Registry record does not match")
+    if current["version"] == manifest["version"]:
+        return False
+    if current["version"] != "1.0.0":
+        raise ValueError("Unexpected current version")
+    return True
+
+
 def main():
     selected = os.getenv("REQUESTED_SERVER") or "all"
     files = {p.parent.name: p for p in sorted(Path("servers").glob("*/server.json"))}
-    if selected != "all":
+    updates = selected == "gateway-updates"
+    if selected != "all" and not updates:
         if selected not in files:
             raise SystemExit("Unknown server directory")
         files = {selected: files[selected]}
@@ -63,10 +86,15 @@ def main():
     for slug, path in files.items():
         try:
             manifest = json.loads(path.read_text())
-            match = existing(manifest)
-            if match:
-                print(f"SKIP {slug} registered as {match}")
-                continue
+            if updates:
+                if not gateway_update(slug, manifest):
+                    print(f"SKIP {slug} outside release or already current")
+                    continue
+            else:
+                match = existing(manifest)
+                if match:
+                    print(f"SKIP {slug} registered as {match}")
+                    continue
             print(f"VALIDATE {slug}")
             subprocess.run(["./mcp-publisher", "validate", path], check=True, timeout=60)
             subprocess.run(["./mcp-publisher", "publish", path], check=True, timeout=90)

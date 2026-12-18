@@ -3,7 +3,7 @@
   "name": "io.github.FlicLabs/medunlock",
   "title": "MedUnlock Orphaned Pharmacopoeia MCP",
   "description": "Search 1,208 FDA off-patent generic drugs, repurposing evidence, and patent data over MCP.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://www.medunlock.org",
   "repository": {
     "url": "https://github.com/FlicLabs/persist-portfolio-mcp",

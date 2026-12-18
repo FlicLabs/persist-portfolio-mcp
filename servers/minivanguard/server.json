@@ -3,7 +3,7 @@
   "name": "io.github.FlicLabs/minivanguard",
   "title": "MiniVanguard Portfolio Analytics MCP",
   "description": "Inspect MiniVanguard on-chain portfolio analytics pages and Pro Stripe checkout links over MCP.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://www.minivanguard.com",
   "repository": {
     "url": "https://github.com/FlicLabs/persist-portfolio-mcp",

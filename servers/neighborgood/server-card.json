@@ -3,7 +3,7 @@
   "serverInfo": {
     "name": "neighborgood-mcp",
     "title": "NeighborGood Local Community Hub MCP",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "description": "Search NeighborGood neighborhood activity guides and Plus/Local Sponsor Stripe plans over MCP.",
   "transport": {
@@ -30,6 +30,11 @@
       "description": "Return verified NeighborGood plans, exact USD pricing, billing intervals, and direct Stripe Checkout or official pricing URLs."
     },
     {
+      "name": "prepare_checkout",
+      "title": "Review a specific NeighborGood plan",
+      "description": "When the user selects a plan from get_pricing_and_checkout, return that exact offer, price, renewal terms and hosted link for their review. Does not purchase, enroll or charge anyone."
+    },
+    {
       "name": "read_llms_guide",
       "title": "Read NeighborGood Live LLMs Guide",
       "description": "Fetch live documentation and structured overview from https://neighborgood.io/llms.txt (or homepage summary if llms.txt is unavailable)."
@@ -42,7 +47,7 @@
     {
       "name": "fetch_page_summary",
       "title": "Fetch NeighborGood Page Summary",
-      "description": "Fetch any public HTTPS page on https://neighborgood.io (relative path or allowed canonical URL) and extract its title, description, headings, Stripe links, and clean text excerpt."
+      "description": "Summarize a public HTML page on https://neighborgood.io. Use a path without query parameters. Data feeds, APIs, accounts and checkout routes are excluded."
     }
   ]
 }

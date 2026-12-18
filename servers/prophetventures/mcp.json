@@ -1,7 +1,7 @@
 {
   "name": "prophetventures-mcp",
   "title": "Prophet Ventures Ripeness Board MCP",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Query the live Idea Locator startup category ripeness board and hash-chained prediction ledger.",
   "protocolVersion": "2025-03-26",
   "transport": "streamable-http",
@@ -24,15 +24,19 @@
   "tools": [
     {
       "name": "query_ripeness_board",
-      "description": "Fetch live startup category ripeness calls (58 categories) from prophetventures.org/data/board.json with optional keyword or kind filter."
+      "description": "Fetch live startup category ripeness calls (58 categories) from prophetventures.org/data/board.json with optional keyword or kind filter. Public preview of up to 5 records."
     },
     {
       "name": "read_prediction_ledger",
-      "description": "Fetch latest hash-chained prediction entries from prophetventures.org/ledger/chain.jsonl."
+      "description": "Fetch latest hash-chained prediction entries from prophetventures.org/ledger/chain.jsonl. Public preview of up to 5 records."
     },
     {
       "name": "get_pricing_and_checkout",
       "description": "Return verified Prophet Ventures (Idea Locator) plans, exact USD pricing, billing intervals, and direct Stripe Checkout or official pricing URLs."
+    },
+    {
+      "name": "prepare_checkout",
+      "description": "When the user selects a plan from get_pricing_and_checkout, return that exact offer, price, renewal terms and hosted link for their review. Does not purchase, enroll or charge anyone."
     },
     {
       "name": "read_llms_guide",
@@ -44,7 +48,7 @@
     },
     {
       "name": "fetch_page_summary",
-      "description": "Fetch any public HTTPS page on https://prophetventures.org (relative path or allowed canonical URL) and extract its title, description, headings, Stripe links, and clean text excerpt."
+      "description": "Summarize a public HTML page on https://prophetventures.org. Use a path without query parameters. Data feeds, APIs, accounts and checkout routes are excluded."
     }
   ]
 }

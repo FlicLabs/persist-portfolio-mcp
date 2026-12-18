@@ -3,7 +3,7 @@
   "name": "io.github.FlicLabs/mememates",
   "title": "MemeMates Humor & Meme Studio MCP",
   "description": "Search MemeMates meme matching & humor community guides and Pro/Sponsor Stripe plans over MCP.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://www.mememates.org",
   "repository": {
     "url": "https://github.com/FlicLabs/persist-portfolio-mcp",

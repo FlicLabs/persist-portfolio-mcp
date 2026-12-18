@@ -3,7 +3,7 @@
   "name": "io.github.FlicLabs/gifmor",
   "title": "Gifmor AI GIF Pack Engine MCP",
   "description": "Search Gifmor AI GIF pack engine guides, LiveCut stream clipping docs, and plan pricing.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://gifmor.com",
   "repository": {
     "url": "https://github.com/FlicLabs/persist-portfolio-mcp",

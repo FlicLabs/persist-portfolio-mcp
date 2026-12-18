@@ -3,7 +3,7 @@
   "name": "io.github.FlicLabs/persist-portfolio-mcp",
   "title": "Persist Ventures Portfolio MCP Gateway",
   "description": "Portfolio gateway sample for the Prophet Ventures startup category board and prediction ledger.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "websiteUrl": "https://rsio-portfolio-mcp.cuelayer.workers.dev",
   "repository": {
     "url": "https://github.com/FlicLabs/persist-portfolio-mcp",

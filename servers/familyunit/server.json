@@ -3,7 +3,7 @@
   "name": "io.github.FlicLabs/familyunit",
   "title": "FamilyUnit U.S. Census Surname MCP",
   "description": "Lookup 162,254 U.S. Census surnames, origin guides, and FamilyUnit archive dossiers over MCP.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://familyunit.org",
   "repository": {
     "url": "https://github.com/FlicLabs/persist-portfolio-mcp",

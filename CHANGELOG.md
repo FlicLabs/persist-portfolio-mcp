@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.2.0 — 2026-12-18
+
+Catalog 1.2.0 adds plan selection and hosted checkout links to 29 gateway servers and updates the Pump Gym, DelegateCapital and ShroomTherapy offers.
+
 ## v1.1.0 — 2026-12-13
 
 - Package 34 servers for Claude Code, Codex, Cursor and Open Agent Plugins.

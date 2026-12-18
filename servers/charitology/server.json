@@ -3,7 +3,7 @@
   "name": "io.github.FlicLabs/charitology",
   "title": "Charitology Global Charity Index MCP",
   "description": "Query IRS 990 and 31-jurisdiction public charity registries and funding-flow studies over MCP.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://charitology.com",
   "repository": {
     "url": "https://github.com/FlicLabs/persist-portfolio-mcp",

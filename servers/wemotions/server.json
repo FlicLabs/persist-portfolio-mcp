@@ -3,7 +3,7 @@
   "name": "io.github.FlicLabs/wemotions",
   "title": "WeMotions Video Reflection App MCP",
   "description": "Search WeMotions video reply & reflection guides and Pro Stripe subscription links over MCP.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://www.wemotions.app",
   "repository": {
     "url": "https://github.com/FlicLabs/persist-portfolio-mcp",

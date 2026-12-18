@@ -1,7 +1,7 @@
 {
   "name": "charitology-mcp",
   "title": "Charitology Global Charity Index MCP",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Query IRS 990 and 31-jurisdiction public charity registries and funding-flow studies over MCP.",
   "protocolVersion": "2025-03-26",
   "transport": "streamable-http",
@@ -28,11 +28,15 @@
     },
     {
       "name": "search_funding_flows",
-      "description": "Search 41+ published public funding-flow datasets and case studies from charitology.com/api/v1/funding-flows.json."
+      "description": "Search 41+ published public funding-flow datasets and case studies from charitology.com/api/v1/funding-flows.json. Public preview of up to 5 records."
     },
     {
       "name": "get_pricing_and_checkout",
       "description": "Return verified Charitology plans, exact USD pricing, billing intervals, and direct Stripe Checkout or official pricing URLs."
+    },
+    {
+      "name": "prepare_checkout",
+      "description": "When the user selects a plan from get_pricing_and_checkout, return that exact offer, price, renewal terms and hosted link for their review. Does not purchase, enroll or charge anyone."
     },
     {
       "name": "read_llms_guide",
@@ -44,7 +48,7 @@
     },
     {
       "name": "fetch_page_summary",
-      "description": "Fetch any public HTTPS page on https://charitology.com (relative path or allowed canonical URL) and extract its title, description, headings, Stripe links, and clean text excerpt."
+      "description": "Summarize a public HTML page on https://charitology.com. Use a path without query parameters. Data feeds, APIs, accounts and checkout routes are excluded."
     }
   ]
 }

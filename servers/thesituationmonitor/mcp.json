@@ -1,7 +1,7 @@
 {
   "name": "thesituationmonitor-mcp",
   "title": "The Situation Monitor Live Threat MCP",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Query live cybersecurity breaches, ransomware, exploited CVEs, and malicious packages over MCP.",
   "protocolVersion": "2025-03-26",
   "transport": "streamable-http",
@@ -24,15 +24,19 @@
   "tools": [
     {
       "name": "get_live_threat_brief",
-      "description": "Fetch live global threat level, analyst sitrep, 24h/7d stats, and active situations from thesituationmonitor.org/data/situation.json."
+      "description": "Fetch live global threat level, analyst sitrep, 24h/7d stats, and active situations from thesituationmonitor.org/data/situation.json. Public preview of up to 5 records."
     },
     {
       "name": "search_security_incidents",
-      "description": "Filter live security incidents, ransomware claims, CVEs, and malicious open-source packages from thesituationmonitor.org/data/situation.json."
+      "description": "Filter live security incidents, ransomware claims, CVEs, and malicious open-source packages from thesituationmonitor.org/data/situation.json. Public preview of up to 5 records."
     },
     {
       "name": "get_pricing_and_checkout",
       "description": "Return verified The Situation Monitor plans, exact USD pricing, billing intervals, and direct Stripe Checkout or official pricing URLs."
+    },
+    {
+      "name": "prepare_checkout",
+      "description": "When the user selects a plan from get_pricing_and_checkout, return that exact offer, price, renewal terms and hosted link for their review. Does not purchase, enroll or charge anyone."
     },
     {
       "name": "read_llms_guide",
@@ -44,7 +48,7 @@
     },
     {
       "name": "fetch_page_summary",
-      "description": "Fetch any public HTTPS page on https://thesituationmonitor.org (relative path or allowed canonical URL) and extract its title, description, headings, Stripe links, and clean text excerpt."
+      "description": "Summarize a public HTML page on https://thesituationmonitor.org. Use a path without query parameters. Data feeds, APIs, accounts and checkout routes are excluded."
     }
   ]
 }
