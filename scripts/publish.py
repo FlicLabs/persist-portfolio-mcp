@@ -1,4 +1,4 @@
-"""Publish missing servers or explicitly upgrade verified gateway registrations."""
+"""Publish missing servers or explicitly upgrade verified registrations."""
 import json
 import os
 from pathlib import Path
@@ -74,10 +74,55 @@ def gateway_update(slug, manifest):
     return True
 
 
+# Releases are constrained to known versions, namespaces and exact HTTPS hosts.
+NATIVE = {
+    "americav2": [
+        "1.0.0",
+        "1.0.1",
+        "https://www.americav2.org/api/mcp"
+    ],
+    "cci-university": [
+        "1.1.0",
+        "1.2.0",
+        "https://cci.university/api/mcp"
+    ],
+    "chicksstarter": [
+        "1.0.0",
+        "1.1.0",
+        "https://www.chicksstarter.com/api/mcp"
+    ],
+    "congressatlas": [
+        "1.0.0",
+        "1.1.0",
+        "https://www.congressatlas.org/api/mcp"
+    ]
+}
+
+
+def native_update(slug, manifest):
+    if slug not in NATIVE:
+        return False
+    prior, version, url = NATIVE[slug]
+    name = "io.github.FlicLabs/" + slug
+    remote = [{"type": "streamable-http", "url": url}]
+    repo = "https://github.com/FlicLabs/persist-portfolio-mcp"
+    if (manifest["name"] != name or manifest["version"] != version or
+            manifest["remotes"] != remote or manifest["repository"]["url"] != repo):
+        raise ValueError("Unexpected local release")
+    record = get(f"/v0.1/servers/{quote(name, safe='')}/versions/latest")
+    current = record["server"]
+    meta = record["_meta"]["io.modelcontextprotocol.registry/official"]
+    if (current["name"] != name or current["remotes"] != remote or
+            current["repository"]["url"] != repo or not meta["isLatest"] or
+            meta["status"] != "active" or current["version"] not in (prior, version)):
+        raise ValueError("Registry version or identity changed")
+    return current["version"] == prior
+
+
 def main():
     selected = os.getenv("REQUESTED_SERVER") or "all"
     files = {p.parent.name: p for p in sorted(Path("servers").glob("*/server.json"))}
-    updates = selected == "gateway-updates"
+    updates = {"gateway-updates": gateway_update, "native-updates": native_update}.get(selected)
     if selected != "all" and not updates:
         if selected not in files:
             raise SystemExit("Unknown server directory")
@@ -87,7 +132,7 @@ def main():
         try:
             manifest = json.loads(path.read_text())
             if updates:
-                if not gateway_update(slug, manifest):
+                if not updates(slug, manifest):
                     print(f"SKIP {slug} outside release or already current")
                     continue
             else:

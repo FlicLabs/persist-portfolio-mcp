@@ -1,8 +1,8 @@
 {
   "name": "americav2-civic-evidence-mcp",
   "title": "America V2 MCP",
-  "version": "1.0.0",
-  "description": "Search U.S. campaign finance, foreign principal and inspector general records.",
+  "version": "1.0.1",
+  "description": "Search public campaign finance and oversight records and open original sources.",
   "protocolVersion": "2025-03-26",
   "transport": "streamable-http",
   "mcp_endpoint": "https://www.americav2.org/api/mcp",

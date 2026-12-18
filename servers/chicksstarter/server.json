@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.FlicLabs/chicksstarter",
   "title": "ChickStarter MCP",
-  "description": "Explore pitch kits, listing options and sponsorships for women-led startups.",
-  "version": "1.0.0",
+  "description": "Compare founder pitch kits, featured listings and sponsorships for women-led startups.",
+  "version": "1.1.0",
   "websiteUrl": "https://www.chicksstarter.com",
   "repository": {
     "url": "https://github.com/FlicLabs/persist-portfolio-mcp",

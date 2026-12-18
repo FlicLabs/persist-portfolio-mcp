@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.FlicLabs/americav2",
   "title": "America V2 MCP",
-  "description": "Search U.S. campaign finance, foreign principal and inspector general records.",
-  "version": "1.0.0",
+  "description": "Search public campaign finance and oversight records and open original sources.",
+  "version": "1.0.1",
   "websiteUrl": "https://www.americav2.org",
   "repository": {
     "url": "https://github.com/FlicLabs/persist-portfolio-mcp",

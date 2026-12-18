@@ -3,9 +3,9 @@
   "serverInfo": {
     "name": "congress-atlas-mcp",
     "title": "Congress Atlas MCP",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
-  "description": "Search congressional member profiles and compare U.S. House and Senate polarization over time.",
+  "description": "Find members of Congress, view chamber polarization and compare research products.",
   "transport": {
     "type": "streamable-http",
     "endpoint": "https://www.congressatlas.org/api/mcp",
@@ -21,6 +21,27 @@
   "websiteUrl": "https://www.congressatlas.org",
   "repositoryUrl": "https://github.com/FlicLabs/persist-portfolio-mcp",
   "tools": [
+    {
+      "name": "prepare_checkout",
+      "description": "Get one Stripe link and its one-time or monthly price for buyer review. This tool never charges a card.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "plan": {
+            "type": "string",
+            "enum": [
+              "congress-119-dataset",
+              "congress-research-pro",
+              "custom-policy-dossier"
+            ]
+          }
+        },
+        "required": [
+          "plan"
+        ],
+        "additionalProperties": false
+      }
+    },
     {
       "name": "get_atlas_overview",
       "description": "Get Congress Atlas coverage (1st-119th Congress, Voteview roll-call votes since 1789, GovInfo BILLSTATUS since 2013, Gallup public approval since 1974) and canonical routes.",

@@ -1,8 +1,8 @@
 {
   "name": "chicksstarter-mcp",
   "title": "ChickStarter MCP",
-  "version": "1.0.0",
-  "description": "Explore pitch kits, listing options and sponsorships for women-led startups.",
+  "version": "1.1.0",
+  "description": "Compare founder pitch kits, featured listings and sponsorships for women-led startups.",
   "protocolVersion": "2025-03-26",
   "transport": "streamable-http",
   "mcp_endpoint": "https://www.chicksstarter.com/api/mcp",
@@ -19,6 +19,27 @@
     }
   },
   "tools": [
+    {
+      "name": "prepare_checkout",
+      "description": "Get one Stripe link and its one-time or monthly price for buyer review. This tool never charges a card.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "plan": {
+            "type": "string",
+            "enum": [
+              "founder_pitch_kit",
+              "founder_featured",
+              "partner_sponsor"
+            ]
+          }
+        },
+        "required": [
+          "plan"
+        ],
+        "additionalProperties": false
+      }
+    },
     {
       "name": "get_pricing_and_checkout",
       "description": "Return verified ChickStarter founder pitch kits, featured startup listing tiers, sponsor options, exact USD prices, and direct Stripe Checkout URLs.",

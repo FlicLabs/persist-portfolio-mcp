@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.FlicLabs/congressatlas",
   "title": "Congress Atlas MCP",
-  "description": "Search congressional member profiles and compare U.S. House and Senate polarization over time.",
-  "version": "1.0.0",
+  "description": "Find members of Congress, view chamber polarization and compare research products.",
+  "version": "1.1.0",
   "websiteUrl": "https://www.congressatlas.org",
   "repository": {
     "url": "https://github.com/FlicLabs/persist-portfolio-mcp",

@@ -4,6 +4,14 @@ Connect to 34 public Streamable HTTP servers. The client configurations use 29 g
 
 The five native services set their own terms. All 29 gateway servers offer free public lookups. For gateway checkout, choose a plan from `get_pricing_and_checkout` and pass its `slug` as `plan_slug` to `prepare_checkout`. Neither tool charges you. Open the returned link and review pricing and renewal terms before paying. Stripe links include a random sales reference. Never pass credentials or payment details to these tools.
 
+## Paid options for CCI University, ChickStarter and Congress Atlas
+
+Browsing is free. Call `prepare_checkout` with a `plan` ID from its schema. Show the buyer the returned Stripe link and price, labeled one-time or monthly. The buyer reviews and pays on Stripe. The tool never charges a card.
+
+### Request tracking for these services
+
+RSIO, the portfolio dashboard, receives the tool name, client category, duration, error status and, for checkout, plan ID. It receives no search text or tool results. A random reference lets RSIO match payments to checkout links.
+
 ## Install the plugin
 
 For Claude Code, run `/plugin marketplace add FlicLabs/persist-portfolio-mcp`, then `/plugin install persist-portfolio-mcp@persist-portfolio-mcp`. The repository also includes Codex and Cursor plugin manifests, an Open Agent Plugins 1.0.0 manifest and an Agent Skill.
@@ -47,7 +55,7 @@ npx skills add FlicLabs/persist-portfolio-mcp
 | **Charitology** | Docs & Knowledge | `7` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/charitology/mcp` | [site](https://charitology.com) · [server.json](servers/charitology/server.json) |
 | **MedUnlock** | Docs & Knowledge | `7` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/medunlock/mcp` | [site](https://www.medunlock.org) · [server.json](servers/medunlock/server.json) |
 | **FraudBad** | Docs & Knowledge | `7` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/fraudbad/mcp` | [site](https://fraudbad.com) · [server.json](servers/fraudbad/server.json) |
-| **Congress Atlas** | Docs & Knowledge | `4` | `https://www.congressatlas.org/api/mcp` | [site](https://www.congressatlas.org) · [server.json](servers/congressatlas/server.json) |
+| **Congress Atlas** | Docs & Knowledge | `5` | `https://www.congressatlas.org/api/mcp` | [site](https://www.congressatlas.org) · [server.json](servers/congressatlas/server.json) |
 | **Prophet Ventures (Idea Locator)** | Docs & Knowledge | `7` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/prophetventures/mcp` | [site](https://prophetventures.org) · [server.json](servers/prophetventures/server.json) |
 | **The Situation Monitor** | Developer Tools | `7` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/thesituationmonitor/mcp` | [site](https://thesituationmonitor.org) · [server.json](servers/thesituationmonitor/server.json) |
 | **GeminiLaunch** | Cloud & Infrastructure | `5` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/geminilaunch/mcp` | [site](https://geminilaunch.com) · [server.json](servers/geminilaunch/server.json) |
@@ -74,8 +82,8 @@ npx skills add FlicLabs/persist-portfolio-mcp
 | **Workplete** | Agent Workflows | `5` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/workplete/mcp` | [site](https://workplete.com) · [server.json](servers/workplete/server.json) |
 | **Colabio** | Developer Tools | `5` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/colabio/mcp` | [site](https://colabio.org) · [server.json](servers/colabio/server.json) |
 | **America V2** | Data & Search | `4` | `https://www.americav2.org/api/mcp` | [site](https://www.americav2.org) · [server.json](servers/americav2/server.json) |
-| **CCI University** | Docs & Knowledge | `5` | `https://cci.university/api/mcp` | [site](https://cci.university) · [server.json](servers/cci-university/server.json) |
-| **ChickStarter** | Payments & Commerce | `3` | `https://www.chicksstarter.com/api/mcp` | [site](https://www.chicksstarter.com) · [server.json](servers/chicksstarter/server.json) |
+| **CCI University** | Docs & Knowledge | `6` | `https://cci.university/api/mcp` | [site](https://cci.university) · [server.json](servers/cci-university/server.json) |
+| **ChickStarter** | Payments & Commerce | `4` | `https://www.chicksstarter.com/api/mcp` | [site](https://www.chicksstarter.com) · [server.json](servers/chicksstarter/server.json) |
 | **FaceSearchAI** | Agent Workflows | `4` | `https://www.facesearchai.com/api/mcp` | [site](https://www.facesearchai.com) · [server.json](servers/facesearchai/server.json) |
 
 ## Registry publication
