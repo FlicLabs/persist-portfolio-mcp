@@ -76,6 +76,11 @@ def gateway_update(slug, manifest):
 
 # Releases are constrained to known versions, namespaces and exact HTTPS hosts.
 NATIVE = {
+    "facesearchai": [
+        "1.0.0",
+        "1.1.0",
+        "https://www.facesearchai.com/api/mcp"
+    ],
     "americav2": [
         "1.0.0",
         "1.0.1",
