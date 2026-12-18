@@ -768,17 +768,18 @@
       "name": "FaceSearchAI",
       "server_name": "facesearchai",
       "title": "FaceSearchAI MCP",
-      "description": "Review FaceSearchAI plans, API documentation, smart glasses support and device pairing.",
+      "description": "Compare Face Search AI plans, quote prepaid API credits and get glasses setup instructions.",
       "website_url": "https://www.facesearchai.com",
       "category": "Agent Workflows",
       "mcp_endpoint": "https://www.facesearchai.com/api/mcp",
       "server_json": "https://raw.githubusercontent.com/FlicLabs/persist-portfolio-mcp/main/servers/facesearchai/server.json",
-      "tool_count": 4,
+      "tool_count": 5,
       "tools": [
         "get_pricing_and_plans",
         "describe_face_search_api",
         "list_supported_glasses",
-        "start_glasses_pairing"
+        "start_glasses_pairing",
+        "prepare_checkout"
       ]
     }
   ]

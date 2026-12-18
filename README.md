@@ -12,6 +12,12 @@ Browsing is free. Call `prepare_checkout` with a `plan` ID from its schema. Show
 
 RSIO, the portfolio dashboard, receives the tool name, client category, duration, error status and, for checkout, plan ID. It receives no search text or tool results. A random reference lets RSIO match payments to checkout links.
 
+## Face Search AI
+
+Compare plans, quote prepaid API credits and get glasses setup instructions at https://www.facesearchai.com/api/mcp. This public endpoint does not search photos or pair devices. Start pairing on your device and approve it at https://www.facesearchai.com/glasses. Keep device codes, keys and photo links out of public MCP requests.
+
+Use `prepare_checkout` for 100, 250, 500, 1,000, 2,500 or 5,000 prepaid API credits. One successful API search uses one credit. The first purchase is at least 100 credits ($50). Eligible customers can buy smaller top-ups online. Review quantity and price before buying. Opening the checkout link cannot charge you. Prepaid API credits are separate from subscriptions and web credits. If you consent to analytics and marketing, a temporary reference in the checkout tab can match a quote to a completed purchase after credits are issued. The report excludes photos, results and account details.
+
 ## Install the plugin
 
 For Claude Code, run `/plugin marketplace add FlicLabs/persist-portfolio-mcp`, then `/plugin install persist-portfolio-mcp@persist-portfolio-mcp`. The repository also includes Codex and Cursor plugin manifests, an Open Agent Plugins 1.0.0 manifest and an Agent Skill.
@@ -84,7 +90,7 @@ npx skills add FlicLabs/persist-portfolio-mcp
 | **America V2** | Data & Search | `4` | `https://www.americav2.org/api/mcp` | [site](https://www.americav2.org) · [server.json](servers/americav2/server.json) |
 | **CCI University** | Docs & Knowledge | `6` | `https://cci.university/api/mcp` | [site](https://cci.university) · [server.json](servers/cci-university/server.json) |
 | **ChickStarter** | Payments & Commerce | `4` | `https://www.chicksstarter.com/api/mcp` | [site](https://www.chicksstarter.com) · [server.json](servers/chicksstarter/server.json) |
-| **FaceSearchAI** | Agent Workflows | `4` | `https://www.facesearchai.com/api/mcp` | [site](https://www.facesearchai.com) · [server.json](servers/facesearchai/server.json) |
+| **FaceSearchAI** | Agent Workflows | `5` | `https://www.facesearchai.com/api/mcp` | [site](https://www.facesearchai.com) · [server.json](servers/facesearchai/server.json) |
 
 ## Registry publication
 

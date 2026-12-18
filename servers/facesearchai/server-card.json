@@ -3,13 +3,13 @@
   "serverInfo": {
     "name": "facesearchai",
     "title": "FaceSearchAI MCP",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
-  "description": "Review FaceSearchAI plans, API documentation, smart glasses support and device pairing.",
+  "description": "Compare Face Search AI plans, quote prepaid API credits and get glasses setup instructions.",
   "transport": {
     "type": "streamable-http",
     "endpoint": "https://www.facesearchai.com/api/mcp",
-    "protocolVersion": "2025-03-26"
+    "protocolVersion": "2025-11-25"
   },
   "authentication": {
     "required": false,
@@ -22,9 +22,6 @@
     "resources": {
       "subscribe": false,
       "listChanged": false
-    },
-    "prompts": {
-      "listChanged": false
     }
   },
   "websiteUrl": "https://www.facesearchai.com",
@@ -32,50 +29,127 @@
   "tools": [
     {
       "name": "get_pricing_and_plans",
-      "description": "Return verified 2026 Face Search AI pricing including 3 free daily searches, $5 One-Time Pass, Monthly, 33%-off Annual, and REST API Starter plans.",
+      "description": "Compare browser plans, monthly API subscriptions and one-time prepaid API credit prices.",
       "inputSchema": {
         "type": "object",
         "properties": {},
+        "required": [],
         "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": true
       }
     },
     {
       "name": "describe_face_search_api",
-      "description": "Return exact REST endpoints, headers, rate limits, and curl quickstart for Face Search AI reverse face search and smart glasses scanning.",
+      "description": "Get official API documentation and account links. Never send keys or photo links to this tool.",
       "inputSchema": {
         "type": "object",
         "properties": {},
+        "required": [],
         "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": true
       }
     },
     {
       "name": "list_supported_glasses",
-      "description": "Fetch the live list of supported Meta & AR Smart Glasses ecosystems and protocols from Face Search AI.",
+      "description": "Read the supported glasses catalog and the official setup link.",
       "inputSchema": {
         "type": "object",
         "properties": {},
+        "required": [],
         "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": true
       }
     },
     {
       "name": "start_glasses_pairing",
-      "description": "Initiate an RFC-8628 6-character HUD pairing code to link an AR smart glasses headset or wearable agent to a Face Search AI account.",
+      "description": "Get instructions only. Start on your device and approve on the official website. No pairing session is created.",
       "inputSchema": {
         "type": "object",
         "properties": {
           "brand": {
             "type": "string",
-            "description": "Glasses brand id (e.g. meta_rayban, mentra_os, even_realities, rokid, custom_ar)",
-            "default": "custom_ar"
-          },
-          "device_name": {
-            "type": "string",
-            "description": "Human-readable nickname shown on the user approval screen",
-            "default": "AI Agent Wearable"
+            "enum": [
+              "meta_rayban",
+              "meta_quest",
+              "apple_vision_pro",
+              "even_realities",
+              "rokid",
+              "xreal",
+              "brilliant_labs",
+              "mentra_os",
+              "rayneo",
+              "vuzix",
+              "snap_spectacles",
+              "custom_ar"
+            ]
           }
         },
+        "required": [],
         "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": true
       }
+    },
+    {
+      "name": "prepare_checkout",
+      "description": "Quote prepaid API credits in US dollars and open a review link. This never charges a card or runs a search.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "credits": {
+            "type": "integer",
+            "enum": [
+              100,
+              250,
+              500,
+              1000,
+              2500,
+              5000
+            ]
+          }
+        },
+        "required": [
+          "credits"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    }
+  ],
+  "resources": [
+    {
+      "uri": "facesearchai://llms",
+      "name": "Face Search AI connector guide",
+      "mimeType": "text/markdown"
+    },
+    {
+      "uri": "facesearchai://pricing",
+      "name": "Face Search AI prices",
+      "mimeType": "application/json"
     }
   ]
 }
